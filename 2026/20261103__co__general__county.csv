@@ -1,0 +1,2706 @@
+county,office,district,party,candidate,votes
+ADAMS,U.S. Senate,,REP,Mark Baisley,62394
+ADAMS,U.S. Senate,,DEM,John Hickenlooper,126040
+ADAMS,U.S. Senate,,FWD,Bob Chew,5713
+ADAMS,U.S. Senate,,AVP,Christopher Baum,380
+ADAMS,U.S. Senate,,LIB,Blake Huber,2628
+ADAMS,U.S. Senate,,UNI,Adam Withrow,1206
+ADAMS,U.S. Senate,,UAF,Donald Willoughby (Write-In),2
+ADAMS,U.S. Senate,,REP,Will Powers (Write-In),2
+ADAMS,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+ALAMOSA,U.S. Senate,,REP,Mark Baisley,2648
+ALAMOSA,U.S. Senate,,DEM,John Hickenlooper,3241
+ALAMOSA,U.S. Senate,,FWD,Bob Chew,136
+ALAMOSA,U.S. Senate,,AVP,Christopher Baum,15
+ALAMOSA,U.S. Senate,,LIB,Blake Huber,70
+ALAMOSA,U.S. Senate,,UNI,Adam Withrow,35
+ALAMOSA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+ALAMOSA,U.S. Senate,,REP,Will Powers (Write-In),0
+ALAMOSA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+ARAPAHOE,U.S. Senate,,REP,Mark Baisley,78969
+ARAPAHOE,U.S. Senate,,DEM,John Hickenlooper,177301
+ARAPAHOE,U.S. Senate,,FWD,Bob Chew,8103
+ARAPAHOE,U.S. Senate,,AVP,Christopher Baum,428
+ARAPAHOE,U.S. Senate,,LIB,Blake Huber,3020
+ARAPAHOE,U.S. Senate,,UNI,Adam Withrow,1500
+ARAPAHOE,U.S. Senate,,UAF,Donald Willoughby (Write-In),2
+ARAPAHOE,U.S. Senate,,REP,Will Powers (Write-In),0
+ARAPAHOE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+ARCHULETA,U.S. Senate,,REP,Mark Baisley,3696
+ARCHULETA,U.S. Senate,,DEM,John Hickenlooper,3620
+ARCHULETA,U.S. Senate,,FWD,Bob Chew,116
+ARCHULETA,U.S. Senate,,AVP,Christopher Baum,8
+ARCHULETA,U.S. Senate,,LIB,Blake Huber,89
+ARCHULETA,U.S. Senate,,UNI,Adam Withrow,33
+ARCHULETA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+ARCHULETA,U.S. Senate,,REP,Will Powers (Write-In),0
+ARCHULETA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+BACA,U.S. Senate,,REP,Mark Baisley,1254
+BACA,U.S. Senate,,DEM,John Hickenlooper,282
+BACA,U.S. Senate,,FWD,Bob Chew,21
+BACA,U.S. Senate,,AVP,Christopher Baum,0
+BACA,U.S. Senate,,LIB,Blake Huber,30
+BACA,U.S. Senate,,UNI,Adam Withrow,2
+BACA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+BACA,U.S. Senate,,REP,Will Powers (Write-In),0
+BACA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+BENT,U.S. Senate,,REP,Mark Baisley,1053
+BENT,U.S. Senate,,DEM,John Hickenlooper,549
+BENT,U.S. Senate,,FWD,Bob Chew,27
+BENT,U.S. Senate,,AVP,Christopher Baum,8
+BENT,U.S. Senate,,LIB,Blake Huber,21
+BENT,U.S. Senate,,UNI,Adam Withrow,6
+BENT,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+BENT,U.S. Senate,,REP,Will Powers (Write-In),0
+BENT,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+BOULDER,U.S. Senate,,REP,Mark Baisley,26964
+BOULDER,U.S. Senate,,DEM,John Hickenlooper,139362
+BOULDER,U.S. Senate,,FWD,Bob Chew,4139
+BOULDER,U.S. Senate,,AVP,Christopher Baum,246
+BOULDER,U.S. Senate,,LIB,Blake Huber,1797
+BOULDER,U.S. Senate,,UNI,Adam Withrow,1055
+BOULDER,U.S. Senate,,UAF,Donald Willoughby (Write-In),2
+BOULDER,U.S. Senate,,REP,Will Powers (Write-In),0
+BOULDER,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+BROOMFIELD,U.S. Senate,,REP,Mark Baisley,10960
+BROOMFIELD,U.S. Senate,,DEM,John Hickenlooper,27471
+BROOMFIELD,U.S. Senate,,FWD,Bob Chew,1288
+BROOMFIELD,U.S. Senate,,AVP,Christopher Baum,63
+BROOMFIELD,U.S. Senate,,LIB,Blake Huber,424
+BROOMFIELD,U.S. Senate,,UNI,Adam Withrow,184
+BROOMFIELD,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+BROOMFIELD,U.S. Senate,,REP,Will Powers (Write-In),0
+BROOMFIELD,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+CHAFFEE,U.S. Senate,,REP,Mark Baisley,4632
+CHAFFEE,U.S. Senate,,DEM,John Hickenlooper,7882
+CHAFFEE,U.S. Senate,,FWD,Bob Chew,250
+CHAFFEE,U.S. Senate,,AVP,Christopher Baum,10
+CHAFFEE,U.S. Senate,,LIB,Blake Huber,174
+CHAFFEE,U.S. Senate,,UNI,Adam Withrow,57
+CHAFFEE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+CHAFFEE,U.S. Senate,,REP,Will Powers (Write-In),0
+CHAFFEE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+CHEYENNE,U.S. Senate,,REP,Mark Baisley,713
+CHEYENNE,U.S. Senate,,DEM,John Hickenlooper,119
+CHEYENNE,U.S. Senate,,FWD,Bob Chew,32
+CHEYENNE,U.S. Senate,,AVP,Christopher Baum,1
+CHEYENNE,U.S. Senate,,LIB,Blake Huber,4
+CHEYENNE,U.S. Senate,,UNI,Adam Withrow,2
+CHEYENNE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+CHEYENNE,U.S. Senate,,REP,Will Powers (Write-In),0
+CHEYENNE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+CLEAR CREEK,U.S. Senate,,REP,Mark Baisley,1678
+CLEAR CREEK,U.S. Senate,,DEM,John Hickenlooper,3172
+CLEAR CREEK,U.S. Senate,,FWD,Bob Chew,153
+CLEAR CREEK,U.S. Senate,,AVP,Christopher Baum,8
+CLEAR CREEK,U.S. Senate,,LIB,Blake Huber,87
+CLEAR CREEK,U.S. Senate,,UNI,Adam Withrow,18
+CLEAR CREEK,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+CLEAR CREEK,U.S. Senate,,REP,Will Powers (Write-In),0
+CLEAR CREEK,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+CONEJOS,U.S. Senate,,REP,Mark Baisley,1783
+CONEJOS,U.S. Senate,,DEM,John Hickenlooper,1613
+CONEJOS,U.S. Senate,,FWD,Bob Chew,45
+CONEJOS,U.S. Senate,,AVP,Christopher Baum,8
+CONEJOS,U.S. Senate,,LIB,Blake Huber,23
+CONEJOS,U.S. Senate,,UNI,Adam Withrow,23
+CONEJOS,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+CONEJOS,U.S. Senate,,REP,Will Powers (Write-In),0
+CONEJOS,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+COSTILLA,U.S. Senate,,REP,Mark Baisley,563
+COSTILLA,U.S. Senate,,DEM,John Hickenlooper,1253
+COSTILLA,U.S. Senate,,FWD,Bob Chew,26
+COSTILLA,U.S. Senate,,AVP,Christopher Baum,12
+COSTILLA,U.S. Senate,,LIB,Blake Huber,26
+COSTILLA,U.S. Senate,,UNI,Adam Withrow,1
+COSTILLA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+COSTILLA,U.S. Senate,,REP,Will Powers (Write-In),0
+COSTILLA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+CROWLEY,U.S. Senate,,REP,Mark Baisley,899
+CROWLEY,U.S. Senate,,DEM,John Hickenlooper,366
+CROWLEY,U.S. Senate,,FWD,Bob Chew,33
+CROWLEY,U.S. Senate,,AVP,Christopher Baum,8
+CROWLEY,U.S. Senate,,LIB,Blake Huber,22
+CROWLEY,U.S. Senate,,UNI,Adam Withrow,6
+CROWLEY,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+CROWLEY,U.S. Senate,,REP,Will Powers (Write-In),0
+CROWLEY,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+CUSTER,U.S. Senate,,REP,Mark Baisley,2047
+CUSTER,U.S. Senate,,DEM,John Hickenlooper,1051
+CUSTER,U.S. Senate,,FWD,Bob Chew,53
+CUSTER,U.S. Senate,,AVP,Christopher Baum,1
+CUSTER,U.S. Senate,,LIB,Blake Huber,40
+CUSTER,U.S. Senate,,UNI,Adam Withrow,6
+CUSTER,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+CUSTER,U.S. Senate,,REP,Will Powers (Write-In),0
+CUSTER,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+DELTA,U.S. Senate,,REP,Mark Baisley,9844
+DELTA,U.S. Senate,,DEM,John Hickenlooper,5837
+DELTA,U.S. Senate,,FWD,Bob Chew,301
+DELTA,U.S. Senate,,AVP,Christopher Baum,36
+DELTA,U.S. Senate,,LIB,Blake Huber,221
+DELTA,U.S. Senate,,UNI,Adam Withrow,78
+DELTA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+DELTA,U.S. Senate,,REP,Will Powers (Write-In),0
+DELTA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+DENVER,U.S. Senate,,REP,Mark Baisley,39412
+DENVER,U.S. Senate,,DEM,John Hickenlooper,255456
+DENVER,U.S. Senate,,FWD,Bob Chew,6729
+DENVER,U.S. Senate,,AVP,Christopher Baum,464
+DENVER,U.S. Senate,,LIB,Blake Huber,2933
+DENVER,U.S. Senate,,UNI,Adam Withrow,1831
+DENVER,U.S. Senate,,UAF,Donald Willoughby (Write-In),4
+DENVER,U.S. Senate,,REP,Will Powers (Write-In),0
+DENVER,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+DOLORES,U.S. Senate,,REP,Mark Baisley,895
+DOLORES,U.S. Senate,,DEM,John Hickenlooper,310
+DOLORES,U.S. Senate,,FWD,Bob Chew,17
+DOLORES,U.S. Senate,,AVP,Christopher Baum,1
+DOLORES,U.S. Senate,,LIB,Blake Huber,13
+DOLORES,U.S. Senate,,UNI,Adam Withrow,7
+DOLORES,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+DOLORES,U.S. Senate,,REP,Will Powers (Write-In),0
+DOLORES,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+DOUGLAS,U.S. Senate,,REP,Mark Baisley,94729
+DOUGLAS,U.S. Senate,,DEM,John Hickenlooper,103383
+DOUGLAS,U.S. Senate,,FWD,Bob Chew,6229
+DOUGLAS,U.S. Senate,,AVP,Christopher Baum,195
+DOUGLAS,U.S. Senate,,LIB,Blake Huber,2378
+DOUGLAS,U.S. Senate,,UNI,Adam Withrow,627
+DOUGLAS,U.S. Senate,,UAF,Donald Willoughby (Write-In),2
+DOUGLAS,U.S. Senate,,REP,Will Powers (Write-In),0
+DOUGLAS,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+EAGLE,U.S. Senate,,REP,Mark Baisley,6873
+EAGLE,U.S. Senate,,DEM,John Hickenlooper,15876
+EAGLE,U.S. Senate,,FWD,Bob Chew,481
+EAGLE,U.S. Senate,,AVP,Christopher Baum,22
+EAGLE,U.S. Senate,,LIB,Blake Huber,278
+EAGLE,U.S. Senate,,UNI,Adam Withrow,79
+EAGLE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+EAGLE,U.S. Senate,,REP,Will Powers (Write-In),0
+EAGLE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+EL PASO,U.S. Senate,,REP,Mark Baisley,144533
+EL PASO,U.S. Senate,,DEM,John Hickenlooper,157613
+EL PASO,U.S. Senate,,FWD,Bob Chew,7339
+EL PASO,U.S. Senate,,AVP,Christopher Baum,585
+EL PASO,U.S. Senate,,LIB,Blake Huber,4772
+EL PASO,U.S. Senate,,UNI,Adam Withrow,1656
+EL PASO,U.S. Senate,,UAF,Donald Willoughby (Write-In),3
+EL PASO,U.S. Senate,,REP,Will Powers (Write-In),0
+EL PASO,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+ELBERT,U.S. Senate,,REP,Mark Baisley,11820
+ELBERT,U.S. Senate,,DEM,John Hickenlooper,4543
+ELBERT,U.S. Senate,,FWD,Bob Chew,610
+ELBERT,U.S. Senate,,AVP,Christopher Baum,35
+ELBERT,U.S. Senate,,LIB,Blake Huber,286
+ELBERT,U.S. Senate,,UNI,Adam Withrow,67
+ELBERT,U.S. Senate,,UAF,Donald Willoughby (Write-In),1
+ELBERT,U.S. Senate,,REP,Will Powers (Write-In),0
+ELBERT,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+FREMONT,U.S. Senate,,REP,Mark Baisley,12544
+FREMONT,U.S. Senate,,DEM,John Hickenlooper,6909
+FREMONT,U.S. Senate,,FWD,Bob Chew,428
+FREMONT,U.S. Senate,,AVP,Christopher Baum,37
+FREMONT,U.S. Senate,,LIB,Blake Huber,245
+FREMONT,U.S. Senate,,UNI,Adam Withrow,88
+FREMONT,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+FREMONT,U.S. Senate,,REP,Will Powers (Write-In),0
+FREMONT,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+GARFIELD,U.S. Senate,,REP,Mark Baisley,10036
+GARFIELD,U.S. Senate,,DEM,John Hickenlooper,14510
+GARFIELD,U.S. Senate,,FWD,Bob Chew,534
+GARFIELD,U.S. Senate,,AVP,Christopher Baum,49
+GARFIELD,U.S. Senate,,LIB,Blake Huber,333
+GARFIELD,U.S. Senate,,UNI,Adam Withrow,101
+GARFIELD,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+GARFIELD,U.S. Senate,,REP,Will Powers (Write-In),0
+GARFIELD,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+GILPIN,U.S. Senate,,REP,Mark Baisley,1281
+GILPIN,U.S. Senate,,DEM,John Hickenlooper,2016
+GILPIN,U.S. Senate,,FWD,Bob Chew,95
+GILPIN,U.S. Senate,,AVP,Christopher Baum,13
+GILPIN,U.S. Senate,,LIB,Blake Huber,85
+GILPIN,U.S. Senate,,UNI,Adam Withrow,10
+GILPIN,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+GILPIN,U.S. Senate,,REP,Will Powers (Write-In),0
+GILPIN,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+GRAND,U.S. Senate,,REP,Mark Baisley,3741
+GRAND,U.S. Senate,,DEM,John Hickenlooper,4609
+GRAND,U.S. Senate,,FWD,Bob Chew,259
+GRAND,U.S. Senate,,AVP,Christopher Baum,11
+GRAND,U.S. Senate,,LIB,Blake Huber,168
+GRAND,U.S. Senate,,UNI,Adam Withrow,38
+GRAND,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+GRAND,U.S. Senate,,REP,Will Powers (Write-In),0
+GRAND,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+GUNNISON,U.S. Senate,,REP,Mark Baisley,2555
+GUNNISON,U.S. Senate,,DEM,John Hickenlooper,6522
+GUNNISON,U.S. Senate,,FWD,Bob Chew,182
+GUNNISON,U.S. Senate,,AVP,Christopher Baum,10
+GUNNISON,U.S. Senate,,LIB,Blake Huber,146
+GUNNISON,U.S. Senate,,UNI,Adam Withrow,48
+GUNNISON,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+GUNNISON,U.S. Senate,,REP,Will Powers (Write-In),0
+GUNNISON,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+HINSDALE,U.S. Senate,,REP,Mark Baisley,257
+HINSDALE,U.S. Senate,,DEM,John Hickenlooper,231
+HINSDALE,U.S. Senate,,FWD,Bob Chew,5
+HINSDALE,U.S. Senate,,AVP,Christopher Baum,3
+HINSDALE,U.S. Senate,,LIB,Blake Huber,15
+HINSDALE,U.S. Senate,,UNI,Adam Withrow,0
+HINSDALE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+HINSDALE,U.S. Senate,,REP,Will Powers (Write-In),0
+HINSDALE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+HUERFANO,U.S. Senate,,REP,Mark Baisley,1706
+HUERFANO,U.S. Senate,,DEM,John Hickenlooper,1896
+HUERFANO,U.S. Senate,,FWD,Bob Chew,74
+HUERFANO,U.S. Senate,,AVP,Christopher Baum,9
+HUERFANO,U.S. Senate,,LIB,Blake Huber,37
+HUERFANO,U.S. Senate,,UNI,Adam Withrow,43
+HUERFANO,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+HUERFANO,U.S. Senate,,REP,Will Powers (Write-In),0
+HUERFANO,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+JACKSON,U.S. Senate,,REP,Mark Baisley,456
+JACKSON,U.S. Senate,,DEM,John Hickenlooper,158
+JACKSON,U.S. Senate,,FWD,Bob Chew,20
+JACKSON,U.S. Senate,,AVP,Christopher Baum,0
+JACKSON,U.S. Senate,,LIB,Blake Huber,11
+JACKSON,U.S. Senate,,UNI,Adam Withrow,1
+JACKSON,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+JACKSON,U.S. Senate,,REP,Will Powers (Write-In),0
+JACKSON,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+JEFFERSON,U.S. Senate,,REP,Mark Baisley,96761
+JEFFERSON,U.S. Senate,,DEM,John Hickenlooper,197359
+JEFFERSON,U.S. Senate,,FWD,Bob Chew,10389
+JEFFERSON,U.S. Senate,,AVP,Christopher Baum,451
+JEFFERSON,U.S. Senate,,LIB,Blake Huber,3876
+JEFFERSON,U.S. Senate,,UNI,Adam Withrow,1600
+JEFFERSON,U.S. Senate,,UAF,Donald Willoughby (Write-In),2
+JEFFERSON,U.S. Senate,,REP,Will Powers (Write-In),2
+JEFFERSON,U.S. Senate,,REP,Ryan Apelbaum (Write-In),1
+KIOWA,U.S. Senate,,REP,Mark Baisley,593
+KIOWA,U.S. Senate,,DEM,John Hickenlooper,88
+KIOWA,U.S. Senate,,FWD,Bob Chew,10
+KIOWA,U.S. Senate,,AVP,Christopher Baum,1
+KIOWA,U.S. Senate,,LIB,Blake Huber,6
+KIOWA,U.S. Senate,,UNI,Adam Withrow,4
+KIOWA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+KIOWA,U.S. Senate,,REP,Will Powers (Write-In),0
+KIOWA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+KIT CARSON,U.S. Senate,,REP,Mark Baisley,2303
+KIT CARSON,U.S. Senate,,DEM,John Hickenlooper,542
+KIT CARSON,U.S. Senate,,FWD,Bob Chew,72
+KIT CARSON,U.S. Senate,,AVP,Christopher Baum,3
+KIT CARSON,U.S. Senate,,LIB,Blake Huber,34
+KIT CARSON,U.S. Senate,,UNI,Adam Withrow,8
+KIT CARSON,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+KIT CARSON,U.S. Senate,,REP,Will Powers (Write-In),0
+KIT CARSON,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+LA PLATA,U.S. Senate,,REP,Mark Baisley,9924
+LA PLATA,U.S. Senate,,DEM,John Hickenlooper,19313
+LA PLATA,U.S. Senate,,FWD,Bob Chew,365
+LA PLATA,U.S. Senate,,AVP,Christopher Baum,38
+LA PLATA,U.S. Senate,,LIB,Blake Huber,384
+LA PLATA,U.S. Senate,,UNI,Adam Withrow,139
+LA PLATA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+LA PLATA,U.S. Senate,,REP,Will Powers (Write-In),0
+LA PLATA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+LAKE,U.S. Senate,,REP,Mark Baisley,1030
+LAKE,U.S. Senate,,DEM,John Hickenlooper,2141
+LAKE,U.S. Senate,,FWD,Bob Chew,90
+LAKE,U.S. Senate,,AVP,Christopher Baum,11
+LAKE,U.S. Senate,,LIB,Blake Huber,76
+LAKE,U.S. Senate,,UNI,Adam Withrow,15
+LAKE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+LAKE,U.S. Senate,,REP,Will Powers (Write-In),0
+LAKE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+LARIMER,U.S. Senate,,REP,Mark Baisley,62977
+LARIMER,U.S. Senate,,DEM,John Hickenlooper,122309
+LARIMER,U.S. Senate,,FWD,Bob Chew,5434
+LARIMER,U.S. Senate,,AVP,Christopher Baum,267
+LARIMER,U.S. Senate,,LIB,Blake Huber,2401
+LARIMER,U.S. Senate,,UNI,Adam Withrow,1037
+LARIMER,U.S. Senate,,UAF,Donald Willoughby (Write-In),1
+LARIMER,U.S. Senate,,REP,Will Powers (Write-In),0
+LARIMER,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+LAS ANIMAS,U.S. Senate,,REP,Mark Baisley,3142
+LAS ANIMAS,U.S. Senate,,DEM,John Hickenlooper,3196
+LAS ANIMAS,U.S. Senate,,FWD,Bob Chew,126
+LAS ANIMAS,U.S. Senate,,AVP,Christopher Baum,11
+LAS ANIMAS,U.S. Senate,,LIB,Blake Huber,69
+LAS ANIMAS,U.S. Senate,,UNI,Adam Withrow,34
+LAS ANIMAS,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+LAS ANIMAS,U.S. Senate,,REP,Will Powers (Write-In),0
+LAS ANIMAS,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+LINCOLN,U.S. Senate,,REP,Mark Baisley,1443
+LINCOLN,U.S. Senate,,DEM,John Hickenlooper,402
+LINCOLN,U.S. Senate,,FWD,Bob Chew,90
+LINCOLN,U.S. Senate,,AVP,Christopher Baum,5
+LINCOLN,U.S. Senate,,LIB,Blake Huber,30
+LINCOLN,U.S. Senate,,UNI,Adam Withrow,3
+LINCOLN,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+LINCOLN,U.S. Senate,,REP,Will Powers (Write-In),0
+LINCOLN,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+LOGAN,U.S. Senate,,REP,Mark Baisley,5531
+LOGAN,U.S. Senate,,DEM,John Hickenlooper,1958
+LOGAN,U.S. Senate,,FWD,Bob Chew,220
+LOGAN,U.S. Senate,,AVP,Christopher Baum,20
+LOGAN,U.S. Senate,,LIB,Blake Huber,101
+LOGAN,U.S. Senate,,UNI,Adam Withrow,31
+LOGAN,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+LOGAN,U.S. Senate,,REP,Will Powers (Write-In),0
+LOGAN,U.S. Senate,,REP,Ryan Apelbaum (Write-In),3
+MESA,U.S. Senate,,REP,Mark Baisley,40963
+MESA,U.S. Senate,,DEM,John Hickenlooper,32433
+MESA,U.S. Senate,,FWD,Bob Chew,1548
+MESA,U.S. Senate,,AVP,Christopher Baum,127
+MESA,U.S. Senate,,LIB,Blake Huber,1011
+MESA,U.S. Senate,,UNI,Adam Withrow,376
+MESA,U.S. Senate,,UAF,Donald Willoughby (Write-In),2
+MESA,U.S. Senate,,REP,Will Powers (Write-In),0
+MESA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+MINERAL,U.S. Senate,,REP,Mark Baisley,314
+MINERAL,U.S. Senate,,DEM,John Hickenlooper,299
+MINERAL,U.S. Senate,,FWD,Bob Chew,18
+MINERAL,U.S. Senate,,AVP,Christopher Baum,3
+MINERAL,U.S. Senate,,LIB,Blake Huber,8
+MINERAL,U.S. Senate,,UNI,Adam Withrow,3
+MINERAL,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+MINERAL,U.S. Senate,,REP,Will Powers (Write-In),0
+MINERAL,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+MOFFAT,U.S. Senate,,REP,Mark Baisley,3861
+MOFFAT,U.S. Senate,,DEM,John Hickenlooper,1212
+MOFFAT,U.S. Senate,,FWD,Bob Chew,143
+MOFFAT,U.S. Senate,,AVP,Christopher Baum,7
+MOFFAT,U.S. Senate,,LIB,Blake Huber,88
+MOFFAT,U.S. Senate,,UNI,Adam Withrow,20
+MOFFAT,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+MOFFAT,U.S. Senate,,REP,Will Powers (Write-In),0
+MOFFAT,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+MONTEZUMA,U.S. Senate,,REP,Mark Baisley,6709
+MONTEZUMA,U.S. Senate,,DEM,John Hickenlooper,5497
+MONTEZUMA,U.S. Senate,,FWD,Bob Chew,166
+MONTEZUMA,U.S. Senate,,AVP,Christopher Baum,36
+MONTEZUMA,U.S. Senate,,LIB,Blake Huber,159
+MONTEZUMA,U.S. Senate,,UNI,Adam Withrow,67
+MONTEZUMA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+MONTEZUMA,U.S. Senate,,REP,Will Powers (Write-In),0
+MONTEZUMA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+MONTROSE,U.S. Senate,,REP,Mark Baisley,12600
+MONTROSE,U.S. Senate,,DEM,John Hickenlooper,8096
+MONTROSE,U.S. Senate,,FWD,Bob Chew,305
+MONTROSE,U.S. Senate,,AVP,Christopher Baum,37
+MONTROSE,U.S. Senate,,LIB,Blake Huber,256
+MONTROSE,U.S. Senate,,UNI,Adam Withrow,83
+MONTROSE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+MONTROSE,U.S. Senate,,REP,Will Powers (Write-In),0
+MONTROSE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+MORGAN,U.S. Senate,,REP,Mark Baisley,6442
+MORGAN,U.S. Senate,,DEM,John Hickenlooper,3382
+MORGAN,U.S. Senate,,FWD,Bob Chew,304
+MORGAN,U.S. Senate,,AVP,Christopher Baum,18
+MORGAN,U.S. Senate,,LIB,Blake Huber,105
+MORGAN,U.S. Senate,,UNI,Adam Withrow,41
+MORGAN,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+MORGAN,U.S. Senate,,REP,Will Powers (Write-In),0
+MORGAN,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+OTERO,U.S. Senate,,REP,Mark Baisley,3998
+OTERO,U.S. Senate,,DEM,John Hickenlooper,2863
+OTERO,U.S. Senate,,FWD,Bob Chew,136
+OTERO,U.S. Senate,,AVP,Christopher Baum,30
+OTERO,U.S. Senate,,LIB,Blake Huber,67
+OTERO,U.S. Senate,,UNI,Adam Withrow,30
+OTERO,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+OTERO,U.S. Senate,,REP,Will Powers (Write-In),0
+OTERO,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+OURAY,U.S. Senate,,REP,Mark Baisley,1228
+OURAY,U.S. Senate,,DEM,John Hickenlooper,2249
+OURAY,U.S. Senate,,FWD,Bob Chew,47
+OURAY,U.S. Senate,,AVP,Christopher Baum,6
+OURAY,U.S. Senate,,LIB,Blake Huber,34
+OURAY,U.S. Senate,,UNI,Adam Withrow,17
+OURAY,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+OURAY,U.S. Senate,,REP,Will Powers (Write-In),0
+OURAY,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+PARK,U.S. Senate,,REP,Mark Baisley,5016
+PARK,U.S. Senate,,DEM,John Hickenlooper,4367
+PARK,U.S. Senate,,FWD,Bob Chew,271
+PARK,U.S. Senate,,AVP,Christopher Baum,16
+PARK,U.S. Senate,,LIB,Blake Huber,154
+PARK,U.S. Senate,,UNI,Adam Withrow,37
+PARK,U.S. Senate,,UAF,Donald Willoughby (Write-In),3
+PARK,U.S. Senate,,REP,Will Powers (Write-In),0
+PARK,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+PHILLIPS,U.S. Senate,,REP,Mark Baisley,1395
+PHILLIPS,U.S. Senate,,DEM,John Hickenlooper,443
+PHILLIPS,U.S. Senate,,FWD,Bob Chew,62
+PHILLIPS,U.S. Senate,,AVP,Christopher Baum,6
+PHILLIPS,U.S. Senate,,LIB,Blake Huber,20
+PHILLIPS,U.S. Senate,,UNI,Adam Withrow,5
+PHILLIPS,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+PHILLIPS,U.S. Senate,,REP,Will Powers (Write-In),0
+PHILLIPS,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+PITKIN,U.S. Senate,,REP,Mark Baisley,1876
+PITKIN,U.S. Senate,,DEM,John Hickenlooper,7108
+PITKIN,U.S. Senate,,FWD,Bob Chew,110
+PITKIN,U.S. Senate,,AVP,Christopher Baum,10
+PITKIN,U.S. Senate,,LIB,Blake Huber,81
+PITKIN,U.S. Senate,,UNI,Adam Withrow,25
+PITKIN,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+PITKIN,U.S. Senate,,REP,Will Powers (Write-In),0
+PITKIN,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+PROWERS,U.S. Senate,,REP,Mark Baisley,2667
+PROWERS,U.S. Senate,,DEM,John Hickenlooper,1205
+PROWERS,U.S. Senate,,FWD,Bob Chew,83
+PROWERS,U.S. Senate,,AVP,Christopher Baum,8
+PROWERS,U.S. Senate,,LIB,Blake Huber,31
+PROWERS,U.S. Senate,,UNI,Adam Withrow,15
+PROWERS,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+PROWERS,U.S. Senate,,REP,Will Powers (Write-In),0
+PROWERS,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+PUEBLO,U.S. Senate,,REP,Mark Baisley,29216
+PUEBLO,U.S. Senate,,DEM,John Hickenlooper,36785
+PUEBLO,U.S. Senate,,FWD,Bob Chew,1341
+PUEBLO,U.S. Senate,,AVP,Christopher Baum,177
+PUEBLO,U.S. Senate,,LIB,Blake Huber,777
+PUEBLO,U.S. Senate,,UNI,Adam Withrow,402
+PUEBLO,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+PUEBLO,U.S. Senate,,REP,Will Powers (Write-In),0
+PUEBLO,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+RIO BLANCO,U.S. Senate,,REP,Mark Baisley,2284
+RIO BLANCO,U.S. Senate,,DEM,John Hickenlooper,562
+RIO BLANCO,U.S. Senate,,FWD,Bob Chew,70
+RIO BLANCO,U.S. Senate,,AVP,Christopher Baum,2
+RIO BLANCO,U.S. Senate,,LIB,Blake Huber,23
+RIO BLANCO,U.S. Senate,,UNI,Adam Withrow,13
+RIO BLANCO,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+RIO BLANCO,U.S. Senate,,REP,Will Powers (Write-In),0
+RIO BLANCO,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+RIO GRANDE,U.S. Senate,,REP,Mark Baisley,2523
+RIO GRANDE,U.S. Senate,,DEM,John Hickenlooper,2153
+RIO GRANDE,U.S. Senate,,FWD,Bob Chew,127
+RIO GRANDE,U.S. Senate,,AVP,Christopher Baum,6
+RIO GRANDE,U.S. Senate,,LIB,Blake Huber,52
+RIO GRANDE,U.S. Senate,,UNI,Adam Withrow,22
+RIO GRANDE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+RIO GRANDE,U.S. Senate,,REP,Will Powers (Write-In),0
+RIO GRANDE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+ROUTT,U.S. Senate,,REP,Mark Baisley,3932
+ROUTT,U.S. Senate,,DEM,John Hickenlooper,9345
+ROUTT,U.S. Senate,,FWD,Bob Chew,320
+ROUTT,U.S. Senate,,AVP,Christopher Baum,17
+ROUTT,U.S. Senate,,LIB,Blake Huber,180
+ROUTT,U.S. Senate,,UNI,Adam Withrow,44
+ROUTT,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+ROUTT,U.S. Senate,,REP,Will Powers (Write-In),0
+ROUTT,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+SAGUACHE,U.S. Senate,,REP,Mark Baisley,1045
+SAGUACHE,U.S. Senate,,DEM,John Hickenlooper,1649
+SAGUACHE,U.S. Senate,,FWD,Bob Chew,54
+SAGUACHE,U.S. Senate,,AVP,Christopher Baum,8
+SAGUACHE,U.S. Senate,,LIB,Blake Huber,38
+SAGUACHE,U.S. Senate,,UNI,Adam Withrow,15
+SAGUACHE,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+SAGUACHE,U.S. Senate,,REP,Will Powers (Write-In),0
+SAGUACHE,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+SAN JUAN,U.S. Senate,,REP,Mark Baisley,152
+SAN JUAN,U.S. Senate,,DEM,John Hickenlooper,396
+SAN JUAN,U.S. Senate,,FWD,Bob Chew,12
+SAN JUAN,U.S. Senate,,AVP,Christopher Baum,2
+SAN JUAN,U.S. Senate,,LIB,Blake Huber,11
+SAN JUAN,U.S. Senate,,UNI,Adam Withrow,1
+SAN JUAN,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+SAN JUAN,U.S. Senate,,REP,Will Powers (Write-In),0
+SAN JUAN,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+SAN MIGUEL,U.S. Senate,,REP,Mark Baisley,834
+SAN MIGUEL,U.S. Senate,,DEM,John Hickenlooper,3147
+SAN MIGUEL,U.S. Senate,,FWD,Bob Chew,65
+SAN MIGUEL,U.S. Senate,,AVP,Christopher Baum,1
+SAN MIGUEL,U.S. Senate,,LIB,Blake Huber,61
+SAN MIGUEL,U.S. Senate,,UNI,Adam Withrow,18
+SAN MIGUEL,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+SAN MIGUEL,U.S. Senate,,REP,Will Powers (Write-In),0
+SAN MIGUEL,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+SEDGWICK,U.S. Senate,,REP,Mark Baisley,754
+SEDGWICK,U.S. Senate,,DEM,John Hickenlooper,268
+SEDGWICK,U.S. Senate,,FWD,Bob Chew,38
+SEDGWICK,U.S. Senate,,AVP,Christopher Baum,2
+SEDGWICK,U.S. Senate,,LIB,Blake Huber,10
+SEDGWICK,U.S. Senate,,UNI,Adam Withrow,6
+SEDGWICK,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+SEDGWICK,U.S. Senate,,REP,Will Powers (Write-In),0
+SEDGWICK,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+SUMMIT,U.S. Senate,,REP,Mark Baisley,3300
+SUMMIT,U.S. Senate,,DEM,John Hickenlooper,10747
+SUMMIT,U.S. Senate,,FWD,Bob Chew,361
+SUMMIT,U.S. Senate,,AVP,Christopher Baum,14
+SUMMIT,U.S. Senate,,LIB,Blake Huber,193
+SUMMIT,U.S. Senate,,UNI,Adam Withrow,68
+SUMMIT,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+SUMMIT,U.S. Senate,,REP,Will Powers (Write-In),0
+SUMMIT,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+TELLER,U.S. Senate,,REP,Mark Baisley,8473
+TELLER,U.S. Senate,,DEM,John Hickenlooper,4817
+TELLER,U.S. Senate,,FWD,Bob Chew,248
+TELLER,U.S. Senate,,AVP,Christopher Baum,16
+TELLER,U.S. Senate,,LIB,Blake Huber,203
+TELLER,U.S. Senate,,UNI,Adam Withrow,46
+TELLER,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+TELLER,U.S. Senate,,REP,Will Powers (Write-In),0
+TELLER,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+WASHINGTON,U.S. Senate,,REP,Mark Baisley,1829
+WASHINGTON,U.S. Senate,,DEM,John Hickenlooper,355
+WASHINGTON,U.S. Senate,,FWD,Bob Chew,58
+WASHINGTON,U.S. Senate,,AVP,Christopher Baum,1
+WASHINGTON,U.S. Senate,,LIB,Blake Huber,30
+WASHINGTON,U.S. Senate,,UNI,Adam Withrow,3
+WASHINGTON,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+WASHINGTON,U.S. Senate,,REP,Will Powers (Write-In),0
+WASHINGTON,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+WELD,U.S. Senate,,REP,Mark Baisley,73312
+WELD,U.S. Senate,,DEM,John Hickenlooper,68938
+WELD,U.S. Senate,,FWD,Bob Chew,4574
+WELD,U.S. Senate,,AVP,Christopher Baum,242
+WELD,U.S. Senate,,LIB,Blake Huber,2146
+WELD,U.S. Senate,,UNI,Adam Withrow,676
+WELD,U.S. Senate,,UAF,Donald Willoughby (Write-In),1
+WELD,U.S. Senate,,REP,Will Powers (Write-In),0
+WELD,U.S. Senate,,REP,Ryan Apelbaum (Write-In),1
+YUMA,U.S. Senate,,REP,Mark Baisley,2797
+YUMA,U.S. Senate,,DEM,John Hickenlooper,789
+YUMA,U.S. Senate,,FWD,Bob Chew,107
+YUMA,U.S. Senate,,AVP,Christopher Baum,4
+YUMA,U.S. Senate,,LIB,Blake Huber,52
+YUMA,U.S. Senate,,UNI,Adam Withrow,5
+YUMA,U.S. Senate,,UAF,Donald Willoughby (Write-In),0
+YUMA,U.S. Senate,,REP,Will Powers (Write-In),0
+YUMA,U.S. Senate,,REP,Ryan Apelbaum (Write-In),0
+ARAPAHOE,U.S. House,1,DEM,Melat Kiros,2079
+ARAPAHOE,U.S. House,1,REP,Christy Peterson,501
+ARAPAHOE,U.S. House,1,UNI,Critter Milton,7
+ARAPAHOE,U.S. House,1,LIB,Chad Humphrey,52
+ARAPAHOE,U.S. House,1,UAF,Shimon Blau,122
+ARAPAHOE,U.S. House,1,DEM,Kevin StClair (Write-In),0
+ARAPAHOE,U.S. House,1,DEM,John Wren (Write-In),0
+ARAPAHOE,U.S. House,1,UAF,Stephen Replin (Write-In),0
+DENVER,U.S. House,1,DEM,Melat Kiros,237003
+DENVER,U.S. House,1,REP,Christy Peterson,42569
+DENVER,U.S. House,1,UNI,Critter Milton,1129
+DENVER,U.S. House,1,LIB,Chad Humphrey,5120
+DENVER,U.S. House,1,UAF,Shimon Blau,16528
+DENVER,U.S. House,1,DEM,Kevin StClair (Write-In),2
+DENVER,U.S. House,1,DEM,John Wren (Write-In),3
+DENVER,U.S. House,1,UAF,Stephen Replin (Write-In),13
+JEFFERSON,U.S. House,1,DEM,Melat Kiros,0
+JEFFERSON,U.S. House,1,REP,Christy Peterson,0
+JEFFERSON,U.S. House,1,UNI,Critter Milton,0
+JEFFERSON,U.S. House,1,LIB,Chad Humphrey,0
+JEFFERSON,U.S. House,1,UAF,Shimon Blau,0
+JEFFERSON,U.S. House,1,DEM,Kevin StClair (Write-In),0
+JEFFERSON,U.S. House,1,DEM,John Wren (Write-In),0
+JEFFERSON,U.S. House,1,UAF,Stephen Replin (Write-In),0
+BOULDER,U.S. House,2,DEM,Joe Neguse,141585
+BOULDER,U.S. House,2,REP,Kelley Anne Dennison,28160
+BOULDER,U.S. House,2,LIB,Gaylon Kent,2997
+BROOMFIELD,U.S. House,2,DEM,Joe Neguse,0
+BROOMFIELD,U.S. House,2,REP,Kelley Anne Dennison,0
+BROOMFIELD,U.S. House,2,LIB,Gaylon Kent,0
+CLEAR CREEK,U.S. House,2,DEM,Joe Neguse,3166
+CLEAR CREEK,U.S. House,2,REP,Kelley Anne Dennison,1723
+CLEAR CREEK,U.S. House,2,LIB,Gaylon Kent,134
+EAGLE,U.S. House,2,DEM,Joe Neguse,12530
+EAGLE,U.S. House,2,REP,Kelley Anne Dennison,6030
+EAGLE,U.S. House,2,LIB,Gaylon Kent,390
+GILPIN,U.S. House,2,DEM,Joe Neguse,2060
+GILPIN,U.S. House,2,REP,Kelley Anne Dennison,1292
+GILPIN,U.S. House,2,LIB,Gaylon Kent,129
+GRAND,U.S. House,2,DEM,Joe Neguse,4752
+GRAND,U.S. House,2,REP,Kelley Anne Dennison,3775
+GRAND,U.S. House,2,LIB,Gaylon Kent,233
+JACKSON,U.S. House,2,DEM,Joe Neguse,162
+JACKSON,U.S. House,2,REP,Kelley Anne Dennison,456
+JACKSON,U.S. House,2,LIB,Gaylon Kent,13
+JEFFERSON,U.S. House,2,DEM,Joe Neguse,731
+JEFFERSON,U.S. House,2,REP,Kelley Anne Dennison,400
+JEFFERSON,U.S. House,2,LIB,Gaylon Kent,28
+LARIMER,U.S. House,2,DEM,Joe Neguse,85184
+LARIMER,U.S. House,2,REP,Kelley Anne Dennison,33207
+LARIMER,U.S. House,2,LIB,Gaylon Kent,2234
+ROUTT,U.S. House,2,DEM,Joe Neguse,9257
+ROUTT,U.S. House,2,REP,Kelley Anne Dennison,4088
+ROUTT,U.S. House,2,LIB,Gaylon Kent,344
+SUMMIT,U.S. House,2,DEM,Joe Neguse,10724
+SUMMIT,U.S. House,2,REP,Kelley Anne Dennison,3424
+SUMMIT,U.S. House,2,LIB,Gaylon Kent,314
+WELD,U.S. House,2,DEM,Joe Neguse,8396
+WELD,U.S. House,2,REP,Kelley Anne Dennison,4817
+WELD,U.S. House,2,LIB,Gaylon Kent,262
+ALAMOSA,U.S. House,3,DEM,Dwayne L. Romero,3032
+ALAMOSA,U.S. House,3,REP,Jeff Hurd,2880
+ALAMOSA,U.S. House,3,LIB,Cory Robertson,91
+ALAMOSA,U.S. House,3,UAF,Clifton Brown,103
+ARCHULETA,U.S. House,3,DEM,Dwayne L. Romero,3477
+ARCHULETA,U.S. House,3,REP,Jeff Hurd,3840
+ARCHULETA,U.S. House,3,LIB,Cory Robertson,108
+ARCHULETA,U.S. House,3,UAF,Clifton Brown,82
+CONEJOS,U.S. House,3,DEM,Dwayne L. Romero,1504
+CONEJOS,U.S. House,3,REP,Jeff Hurd,1895
+CONEJOS,U.S. House,3,LIB,Cory Robertson,33
+CONEJOS,U.S. House,3,UAF,Clifton Brown,53
+COSTILLA,U.S. House,3,DEM,Dwayne L. Romero,1165
+COSTILLA,U.S. House,3,REP,Jeff Hurd,615
+COSTILLA,U.S. House,3,LIB,Cory Robertson,34
+COSTILLA,U.S. House,3,UAF,Clifton Brown,42
+DELTA,U.S. House,3,DEM,Dwayne L. Romero,5412
+DELTA,U.S. House,3,REP,Jeff Hurd,10151
+DELTA,U.S. House,3,LIB,Cory Robertson,332
+DELTA,U.S. House,3,UAF,Clifton Brown,298
+DOLORES,U.S. House,3,DEM,Dwayne L. Romero,287
+DOLORES,U.S. House,3,REP,Jeff Hurd,898
+DOLORES,U.S. House,3,LIB,Cory Robertson,18
+DOLORES,U.S. House,3,UAF,Clifton Brown,33
+EAGLE,U.S. House,3,DEM,Dwayne L. Romero,3129
+EAGLE,U.S. House,3,REP,Jeff Hurd,1175
+EAGLE,U.S. House,3,LIB,Cory Robertson,62
+EAGLE,U.S. House,3,UAF,Clifton Brown,40
+GARFIELD,U.S. House,3,DEM,Dwayne L. Romero,13827
+GARFIELD,U.S. House,3,REP,Jeff Hurd,10809
+GARFIELD,U.S. House,3,LIB,Cory Robertson,416
+GARFIELD,U.S. House,3,UAF,Clifton Brown,307
+GUNNISON,U.S. House,3,DEM,Dwayne L. Romero,6216
+GUNNISON,U.S. House,3,REP,Jeff Hurd,2891
+GUNNISON,U.S. House,3,LIB,Cory Robertson,165
+GUNNISON,U.S. House,3,UAF,Clifton Brown,132
+HINSDALE,U.S. House,3,DEM,Dwayne L. Romero,210
+HINSDALE,U.S. House,3,REP,Jeff Hurd,270
+HINSDALE,U.S. House,3,LIB,Cory Robertson,14
+HINSDALE,U.S. House,3,UAF,Clifton Brown,12
+HUERFANO,U.S. House,3,DEM,Dwayne L. Romero,1764
+HUERFANO,U.S. House,3,REP,Jeff Hurd,1809
+HUERFANO,U.S. House,3,LIB,Cory Robertson,71
+HUERFANO,U.S. House,3,UAF,Clifton Brown,99
+LA PLATA,U.S. House,3,DEM,Dwayne L. Romero,18732
+LA PLATA,U.S. House,3,REP,Jeff Hurd,10577
+LA PLATA,U.S. House,3,LIB,Cory Robertson,413
+LA PLATA,U.S. House,3,UAF,Clifton Brown,337
+LAS ANIMAS,U.S. House,3,DEM,Dwayne L. Romero,2916
+LAS ANIMAS,U.S. House,3,REP,Jeff Hurd,3369
+LAS ANIMAS,U.S. House,3,LIB,Cory Robertson,90
+LAS ANIMAS,U.S. House,3,UAF,Clifton Brown,152
+MESA,U.S. House,3,DEM,Dwayne L. Romero,29917
+MESA,U.S. House,3,REP,Jeff Hurd,43636
+MESA,U.S. House,3,LIB,Cory Robertson,1486
+MESA,U.S. House,3,UAF,Clifton Brown,1188
+MINERAL,U.S. House,3,DEM,Dwayne L. Romero,271
+MINERAL,U.S. House,3,REP,Jeff Hurd,343
+MINERAL,U.S. House,3,LIB,Cory Robertson,15
+MINERAL,U.S. House,3,UAF,Clifton Brown,14
+MOFFAT,U.S. House,3,DEM,Dwayne L. Romero,1097
+MOFFAT,U.S. House,3,REP,Jeff Hurd,4015
+MOFFAT,U.S. House,3,LIB,Cory Robertson,121
+MOFFAT,U.S. House,3,UAF,Clifton Brown,88
+MONTEZUMA,U.S. House,3,DEM,Dwayne L. Romero,5265
+MONTEZUMA,U.S. House,3,REP,Jeff Hurd,6913
+MONTEZUMA,U.S. House,3,LIB,Cory Robertson,215
+MONTEZUMA,U.S. House,3,UAF,Clifton Brown,191
+MONTROSE,U.S. House,3,DEM,Dwayne L. Romero,7556
+MONTROSE,U.S. House,3,REP,Jeff Hurd,13139
+MONTROSE,U.S. House,3,LIB,Cory Robertson,336
+MONTROSE,U.S. House,3,UAF,Clifton Brown,310
+OTERO,U.S. House,3,DEM,Dwayne L. Romero,2537
+OTERO,U.S. House,3,REP,Jeff Hurd,4291
+OTERO,U.S. House,3,LIB,Cory Robertson,99
+OTERO,U.S. House,3,UAF,Clifton Brown,172
+OURAY,U.S. House,3,DEM,Dwayne L. Romero,2163
+OURAY,U.S. House,3,REP,Jeff Hurd,1304
+OURAY,U.S. House,3,LIB,Cory Robertson,48
+OURAY,U.S. House,3,UAF,Clifton Brown,43
+PITKIN,U.S. House,3,DEM,Dwayne L. Romero,6946
+PITKIN,U.S. House,3,REP,Jeff Hurd,2072
+PITKIN,U.S. House,3,LIB,Cory Robertson,93
+PITKIN,U.S. House,3,UAF,Clifton Brown,68
+PUEBLO,U.S. House,3,DEM,Dwayne L. Romero,34588
+PUEBLO,U.S. House,3,REP,Jeff Hurd,31347
+PUEBLO,U.S. House,3,LIB,Cory Robertson,1133
+PUEBLO,U.S. House,3,UAF,Clifton Brown,1404
+RIO BLANCO,U.S. House,3,DEM,Dwayne L. Romero,475
+RIO BLANCO,U.S. House,3,REP,Jeff Hurd,2375
+RIO BLANCO,U.S. House,3,LIB,Cory Robertson,48
+RIO BLANCO,U.S. House,3,UAF,Clifton Brown,43
+RIO GRANDE,U.S. House,3,DEM,Dwayne L. Romero,2003
+RIO GRANDE,U.S. House,3,REP,Jeff Hurd,2710
+RIO GRANDE,U.S. House,3,LIB,Cory Robertson,68
+RIO GRANDE,U.S. House,3,UAF,Clifton Brown,78
+SAGUACHE,U.S. House,3,DEM,Dwayne L. Romero,1625
+SAGUACHE,U.S. House,3,REP,Jeff Hurd,1062
+SAGUACHE,U.S. House,3,LIB,Cory Robertson,50
+SAGUACHE,U.S. House,3,UAF,Clifton Brown,57
+SAN JUAN,U.S. House,3,DEM,Dwayne L. Romero,377
+SAN JUAN,U.S. House,3,REP,Jeff Hurd,162
+SAN JUAN,U.S. House,3,LIB,Cory Robertson,15
+SAN JUAN,U.S. House,3,UAF,Clifton Brown,12
+SAN MIGUEL,U.S. House,3,DEM,Dwayne L. Romero,3025
+SAN MIGUEL,U.S. House,3,REP,Jeff Hurd,954
+SAN MIGUEL,U.S. House,3,LIB,Cory Robertson,74
+SAN MIGUEL,U.S. House,3,UAF,Clifton Brown,43
+ADAMS,U.S. House,4,REP,Lauren Boebert,3931
+ADAMS,U.S. House,4,DEM,Eileen Laubacher,2270
+ADAMS,U.S. House,4,LIB,Douglas Mangeris,209
+ADAMS,U.S. House,4,REP,Luis Galvan (Write-In),0
+ARAPAHOE,U.S. House,4,REP,Lauren Boebert,6403
+ARAPAHOE,U.S. House,4,DEM,Eileen Laubacher,10283
+ARAPAHOE,U.S. House,4,LIB,Douglas Mangeris,586
+ARAPAHOE,U.S. House,4,REP,Luis Galvan (Write-In),1
+BACA,U.S. House,4,REP,Lauren Boebert,1187
+BACA,U.S. House,4,DEM,Eileen Laubacher,311
+BACA,U.S. House,4,LIB,Douglas Mangeris,74
+BACA,U.S. House,4,REP,Luis Galvan (Write-In),0
+BENT,U.S. House,4,REP,Lauren Boebert,985
+BENT,U.S. House,4,DEM,Eileen Laubacher,578
+BENT,U.S. House,4,LIB,Douglas Mangeris,76
+BENT,U.S. House,4,REP,Luis Galvan (Write-In),0
+CHEYENNE,U.S. House,4,REP,Lauren Boebert,701
+CHEYENNE,U.S. House,4,DEM,Eileen Laubacher,143
+CHEYENNE,U.S. House,4,LIB,Douglas Mangeris,16
+CHEYENNE,U.S. House,4,REP,Luis Galvan (Write-In),0
+CROWLEY,U.S. House,4,REP,Lauren Boebert,873
+CROWLEY,U.S. House,4,DEM,Eileen Laubacher,376
+CROWLEY,U.S. House,4,LIB,Douglas Mangeris,72
+CROWLEY,U.S. House,4,REP,Luis Galvan (Write-In),0
+DOUGLAS,U.S. House,4,REP,Lauren Boebert,87550
+DOUGLAS,U.S. House,4,DEM,Eileen Laubacher,109607
+DOUGLAS,U.S. House,4,LIB,Douglas Mangeris,6195
+DOUGLAS,U.S. House,4,REP,Luis Galvan (Write-In),58
+EL PASO,U.S. House,4,REP,Lauren Boebert,2954
+EL PASO,U.S. House,4,DEM,Eileen Laubacher,937
+EL PASO,U.S. House,4,LIB,Douglas Mangeris,196
+EL PASO,U.S. House,4,REP,Luis Galvan (Write-In),3
+ELBERT,U.S. House,4,REP,Lauren Boebert,11395
+ELBERT,U.S. House,4,DEM,Eileen Laubacher,5193
+ELBERT,U.S. House,4,LIB,Douglas Mangeris,706
+ELBERT,U.S. House,4,REP,Luis Galvan (Write-In),1
+KIOWA,U.S. House,4,REP,Lauren Boebert,576
+KIOWA,U.S. House,4,DEM,Eileen Laubacher,90
+KIOWA,U.S. House,4,LIB,Douglas Mangeris,22
+KIOWA,U.S. House,4,REP,Luis Galvan (Write-In),0
+KIT CARSON,U.S. House,4,REP,Lauren Boebert,2237
+KIT CARSON,U.S. House,4,DEM,Eileen Laubacher,598
+KIT CARSON,U.S. House,4,LIB,Douglas Mangeris,90
+KIT CARSON,U.S. House,4,REP,Luis Galvan (Write-In),0
+LARIMER,U.S. House,4,REP,Lauren Boebert,23427
+LARIMER,U.S. House,4,DEM,Eileen Laubacher,33603
+LARIMER,U.S. House,4,LIB,Douglas Mangeris,2052
+LARIMER,U.S. House,4,REP,Luis Galvan (Write-In),12
+LINCOLN,U.S. House,4,REP,Lauren Boebert,1387
+LINCOLN,U.S. House,4,DEM,Eileen Laubacher,478
+LINCOLN,U.S. House,4,LIB,Douglas Mangeris,81
+LINCOLN,U.S. House,4,REP,Luis Galvan (Write-In),2
+LOGAN,U.S. House,4,REP,Lauren Boebert,5223
+LOGAN,U.S. House,4,DEM,Eileen Laubacher,2292
+LOGAN,U.S. House,4,LIB,Douglas Mangeris,272
+LOGAN,U.S. House,4,REP,Luis Galvan (Write-In),1
+MORGAN,U.S. House,4,REP,Lauren Boebert,6115
+MORGAN,U.S. House,4,DEM,Eileen Laubacher,3679
+MORGAN,U.S. House,4,LIB,Douglas Mangeris,385
+MORGAN,U.S. House,4,REP,Luis Galvan (Write-In),0
+PHILLIPS,U.S. House,4,REP,Lauren Boebert,1314
+PHILLIPS,U.S. House,4,DEM,Eileen Laubacher,528
+PHILLIPS,U.S. House,4,LIB,Douglas Mangeris,61
+PHILLIPS,U.S. House,4,REP,Luis Galvan (Write-In),0
+PROWERS,U.S. House,4,REP,Lauren Boebert,2565
+PROWERS,U.S. House,4,DEM,Eileen Laubacher,1308
+PROWERS,U.S. House,4,LIB,Douglas Mangeris,113
+PROWERS,U.S. House,4,REP,Luis Galvan (Write-In),0
+SEDGWICK,U.S. House,4,REP,Lauren Boebert,739
+SEDGWICK,U.S. House,4,DEM,Eileen Laubacher,313
+SEDGWICK,U.S. House,4,LIB,Douglas Mangeris,27
+SEDGWICK,U.S. House,4,REP,Luis Galvan (Write-In),0
+WASHINGTON,U.S. House,4,REP,Lauren Boebert,1707
+WASHINGTON,U.S. House,4,DEM,Eileen Laubacher,452
+WASHINGTON,U.S. House,4,LIB,Douglas Mangeris,86
+WASHINGTON,U.S. House,4,REP,Luis Galvan (Write-In),0
+WELD,U.S. House,4,REP,Lauren Boebert,20335
+WELD,U.S. House,4,DEM,Eileen Laubacher,13728
+WELD,U.S. House,4,LIB,Douglas Mangeris,1304
+WELD,U.S. House,4,REP,Luis Galvan (Write-In),9
+YUMA,U.S. House,4,REP,Lauren Boebert,2622
+YUMA,U.S. House,4,DEM,Eileen Laubacher,985
+YUMA,U.S. House,4,LIB,Douglas Mangeris,119
+YUMA,U.S. House,4,REP,Luis Galvan (Write-In),1
+EL PASO,U.S. House,5,REP,Jeff Crank,141986
+EL PASO,U.S. House,5,DEM,Jessica Killin,157803
+EL PASO,U.S. House,5,ACN,Christopher Mitchell,5397
+EL PASO,U.S. House,5,LIB,"Mark ""Marky Jr"" Elworth",6088
+EL PASO,U.S. House,5,UAF,Steven Fuller (Write-In),202
+ADAMS,U.S. House,6,DEM,Jason Crow,10503
+ADAMS,U.S. House,6,REP,Jason Clark,2346
+ADAMS,U.S. House,6,LIB,Patty McMahon,214
+ADAMS,U.S. House,6,UNI,Meredith Ryan,157
+ADAMS,U.S. House,6,UAF,Samir Witta,174
+ARAPAHOE,U.S. House,6,DEM,Jason Crow,163739
+ARAPAHOE,U.S. House,6,REP,Jason Clark,74475
+ARAPAHOE,U.S. House,6,LIB,Patty McMahon,3853
+ARAPAHOE,U.S. House,6,UNI,Meredith Ryan,1571
+ARAPAHOE,U.S. House,6,UAF,Samir Witta,2360
+DENVER,U.S. House,6,DEM,Jason Crow,475
+DENVER,U.S. House,6,REP,Jason Clark,99
+DENVER,U.S. House,6,LIB,Patty McMahon,8
+DENVER,U.S. House,6,UNI,Meredith Ryan,7
+DENVER,U.S. House,6,UAF,Samir Witta,3
+DOUGLAS,U.S. House,6,DEM,Jason Crow,1860
+DOUGLAS,U.S. House,6,REP,Jason Clark,1385
+DOUGLAS,U.S. House,6,LIB,Patty McMahon,30
+DOUGLAS,U.S. House,6,UNI,Meredith Ryan,10
+DOUGLAS,U.S. House,6,UAF,Samir Witta,10
+JEFFERSON,U.S. House,6,DEM,Jason Crow,18470
+JEFFERSON,U.S. House,6,REP,Jason Clark,14009
+JEFFERSON,U.S. House,6,LIB,Patty McMahon,582
+JEFFERSON,U.S. House,6,UNI,Meredith Ryan,171
+JEFFERSON,U.S. House,6,UAF,Samir Witta,214
+ADAMS,U.S. House,7,REP,Tim Bennett,371
+ADAMS,U.S. House,7,DEM,Brittany Pettersen,959
+ADAMS,U.S. House,7,UNI,Susan Hall,9
+ADAMS,U.S. House,7,ACN,Lawrence Kyle Clark,5
+ADAMS,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",8
+ADAMS,U.S. House,7,UAF,Joe Krzeczkowski,24
+BROOMFIELD,U.S. House,7,REP,Tim Bennett,11966
+BROOMFIELD,U.S. House,7,DEM,Brittany Pettersen,27126
+BROOMFIELD,U.S. House,7,UNI,Susan Hall,169
+BROOMFIELD,U.S. House,7,ACN,Lawrence Kyle Clark,99
+BROOMFIELD,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",384
+BROOMFIELD,U.S. House,7,UAF,Joe Krzeczkowski,431
+CHAFFEE,U.S. House,7,REP,Tim Bennett,4760
+CHAFFEE,U.S. House,7,DEM,Brittany Pettersen,7828
+CHAFFEE,U.S. House,7,UNI,Susan Hall,50
+CHAFFEE,U.S. House,7,ACN,Lawrence Kyle Clark,50
+CHAFFEE,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",138
+CHAFFEE,U.S. House,7,UAF,Joe Krzeczkowski,117
+CUSTER,U.S. House,7,REP,Tim Bennett,2055
+CUSTER,U.S. House,7,DEM,Brittany Pettersen,1051
+CUSTER,U.S. House,7,UNI,Susan Hall,5
+CUSTER,U.S. House,7,ACN,Lawrence Kyle Clark,20
+CUSTER,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",37
+CUSTER,U.S. House,7,UAF,Joe Krzeczkowski,28
+EL PASO,U.S. House,7,REP,Tim Bennett,121
+EL PASO,U.S. House,7,DEM,Brittany Pettersen,177
+EL PASO,U.S. House,7,UNI,Susan Hall,0
+EL PASO,U.S. House,7,ACN,Lawrence Kyle Clark,1
+EL PASO,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",3
+EL PASO,U.S. House,7,UAF,Joe Krzeczkowski,2
+FREMONT,U.S. House,7,REP,Tim Bennett,12751
+FREMONT,U.S. House,7,DEM,Brittany Pettersen,6796
+FREMONT,U.S. House,7,UNI,Susan Hall,106
+FREMONT,U.S. House,7,ACN,Lawrence Kyle Clark,112
+FREMONT,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",219
+FREMONT,U.S. House,7,UAF,Joe Krzeczkowski,184
+JEFFERSON,U.S. House,7,REP,Tim Bennett,90166
+JEFFERSON,U.S. House,7,DEM,Brittany Pettersen,174894
+JEFFERSON,U.S. House,7,UNI,Susan Hall,1380
+JEFFERSON,U.S. House,7,ACN,Lawrence Kyle Clark,936
+JEFFERSON,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",3048
+JEFFERSON,U.S. House,7,UAF,Joe Krzeczkowski,3418
+LAKE,U.S. House,7,REP,Tim Bennett,1079
+LAKE,U.S. House,7,DEM,Brittany Pettersen,2111
+LAKE,U.S. House,7,UNI,Susan Hall,20
+LAKE,U.S. House,7,ACN,Lawrence Kyle Clark,15
+LAKE,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",63
+LAKE,U.S. House,7,UAF,Joe Krzeczkowski,59
+PARK,U.S. House,7,REP,Tim Bennett,5154
+PARK,U.S. House,7,DEM,Brittany Pettersen,4331
+PARK,U.S. House,7,UNI,Susan Hall,34
+PARK,U.S. House,7,ACN,Lawrence Kyle Clark,43
+PARK,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",137
+PARK,U.S. House,7,UAF,Joe Krzeczkowski,130
+TELLER,U.S. House,7,REP,Tim Bennett,8567
+TELLER,U.S. House,7,DEM,Brittany Pettersen,4767
+TELLER,U.S. House,7,UNI,Susan Hall,29
+TELLER,U.S. House,7,ACN,Lawrence Kyle Clark,42
+TELLER,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",181
+TELLER,U.S. House,7,UAF,Joe Krzeczkowski,147
+WELD,U.S. House,7,REP,Tim Bennett,0
+WELD,U.S. House,7,DEM,Brittany Pettersen,2
+WELD,U.S. House,7,UNI,Susan Hall,0
+WELD,U.S. House,7,ACN,Lawrence Kyle Clark,0
+WELD,U.S. House,7,LIB,"Dan ""Kilo"" Sallis",0
+WELD,U.S. House,7,UAF,Joe Krzeczkowski,0
+ADAMS,U.S. House,8,REP,Gabe Evans,61322
+ADAMS,U.S. House,8,DEM,Manny Rutinel,108987
+ADAMS,U.S. House,8,LIB,Dave Wood,6824
+LARIMER,U.S. House,8,REP,Gabe Evans,5759
+LARIMER,U.S. House,8,DEM,Manny Rutinel,5990
+LARIMER,U.S. House,8,LIB,Dave Wood,431
+WELD,U.S. House,8,REP,Gabe Evans,50628
+WELD,U.S. House,8,DEM,Manny Rutinel,45978
+WELD,U.S. House,8,LIB,Dave Wood,4013
+ADAMS,Governor,,REP,Victor Marx / George Washington Markert,60032
+ADAMS,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,126180
+ADAMS,Governor,,ACN,Stephen T. Hamilton / James K Treibert,1427
+ADAMS,Governor,,LIB,Eric Mulder / Wayne Harlos,3260
+ADAMS,Governor,,UNI,Jeff Peckman / T.J. Cole,523
+ADAMS,Governor,,AVP,Erik Underwood / Frank Atwood,878
+ADAMS,Governor,,UAF,Greg Lopez / Taralyn Romero,5415
+ALAMOSA,Governor,,REP,Victor Marx / George Washington Markert,2558
+ALAMOSA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,3260
+ALAMOSA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,48
+ALAMOSA,Governor,,LIB,Eric Mulder / Wayne Harlos,56
+ALAMOSA,Governor,,UNI,Jeff Peckman / T.J. Cole,15
+ALAMOSA,Governor,,AVP,Erik Underwood / Frank Atwood,30
+ALAMOSA,Governor,,UAF,Greg Lopez / Taralyn Romero,162
+ARAPAHOE,Governor,,REP,Victor Marx / George Washington Markert,72086
+ARAPAHOE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,179377
+ARAPAHOE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,1570
+ARAPAHOE,Governor,,LIB,Eric Mulder / Wayne Harlos,4684
+ARAPAHOE,Governor,,UNI,Jeff Peckman / T.J. Cole,678
+ARAPAHOE,Governor,,AVP,Erik Underwood / Frank Atwood,1053
+ARAPAHOE,Governor,,UAF,Greg Lopez / Taralyn Romero,7894
+ARCHULETA,Governor,,REP,Victor Marx / George Washington Markert,3612
+ARCHULETA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,3569
+ARCHULETA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,53
+ARCHULETA,Governor,,LIB,Eric Mulder / Wayne Harlos,111
+ARCHULETA,Governor,,UNI,Jeff Peckman / T.J. Cole,7
+ARCHULETA,Governor,,AVP,Erik Underwood / Frank Atwood,16
+ARCHULETA,Governor,,UAF,Greg Lopez / Taralyn Romero,137
+BACA,Governor,,REP,Victor Marx / George Washington Markert,1215
+BACA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,272
+BACA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,16
+BACA,Governor,,LIB,Eric Mulder / Wayne Harlos,15
+BACA,Governor,,UNI,Jeff Peckman / T.J. Cole,7
+BACA,Governor,,AVP,Erik Underwood / Frank Atwood,4
+BACA,Governor,,UAF,Greg Lopez / Taralyn Romero,60
+BENT,Governor,,REP,Victor Marx / George Washington Markert,1014
+BENT,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,516
+BENT,Governor,,ACN,Stephen T. Hamilton / James K Treibert,16
+BENT,Governor,,LIB,Eric Mulder / Wayne Harlos,15
+BENT,Governor,,UNI,Jeff Peckman / T.J. Cole,5
+BENT,Governor,,AVP,Erik Underwood / Frank Atwood,1
+BENT,Governor,,UAF,Greg Lopez / Taralyn Romero,96
+BOULDER,Governor,,REP,Victor Marx / George Washington Markert,24852
+BOULDER,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,141292
+BOULDER,Governor,,ACN,Stephen T. Hamilton / James K Treibert,671
+BOULDER,Governor,,LIB,Eric Mulder / Wayne Harlos,2610
+BOULDER,Governor,,UNI,Jeff Peckman / T.J. Cole,440
+BOULDER,Governor,,AVP,Erik Underwood / Frank Atwood,700
+BOULDER,Governor,,UAF,Greg Lopez / Taralyn Romero,2700
+BROOMFIELD,Governor,,REP,Victor Marx / George Washington Markert,10320
+BROOMFIELD,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,27940
+BROOMFIELD,Governor,,ACN,Stephen T. Hamilton / James K Treibert,204
+BROOMFIELD,Governor,,LIB,Eric Mulder / Wayne Harlos,638
+BROOMFIELD,Governor,,UNI,Jeff Peckman / T.J. Cole,114
+BROOMFIELD,Governor,,AVP,Erik Underwood / Frank Atwood,137
+BROOMFIELD,Governor,,UAF,Greg Lopez / Taralyn Romero,876
+CHAFFEE,Governor,,REP,Victor Marx / George Washington Markert,4483
+CHAFFEE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,7837
+CHAFFEE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,60
+CHAFFEE,Governor,,LIB,Eric Mulder / Wayne Harlos,205
+CHAFFEE,Governor,,UNI,Jeff Peckman / T.J. Cole,38
+CHAFFEE,Governor,,AVP,Erik Underwood / Frank Atwood,27
+CHAFFEE,Governor,,UAF,Greg Lopez / Taralyn Romero,256
+CHEYENNE,Governor,,REP,Victor Marx / George Washington Markert,682
+CHEYENNE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,110
+CHEYENNE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,11
+CHEYENNE,Governor,,LIB,Eric Mulder / Wayne Harlos,8
+CHEYENNE,Governor,,UNI,Jeff Peckman / T.J. Cole,3
+CHEYENNE,Governor,,AVP,Erik Underwood / Frank Atwood,1
+CHEYENNE,Governor,,UAF,Greg Lopez / Taralyn Romero,59
+CLEAR CREEK,Governor,,REP,Victor Marx / George Washington Markert,1548
+CLEAR CREEK,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,3156
+CLEAR CREEK,Governor,,ACN,Stephen T. Hamilton / James K Treibert,27
+CLEAR CREEK,Governor,,LIB,Eric Mulder / Wayne Harlos,135
+CLEAR CREEK,Governor,,UNI,Jeff Peckman / T.J. Cole,15
+CLEAR CREEK,Governor,,AVP,Erik Underwood / Frank Atwood,21
+CLEAR CREEK,Governor,,UAF,Greg Lopez / Taralyn Romero,181
+CONEJOS,Governor,,REP,Victor Marx / George Washington Markert,1708
+CONEJOS,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1592
+CONEJOS,Governor,,ACN,Stephen T. Hamilton / James K Treibert,23
+CONEJOS,Governor,,LIB,Eric Mulder / Wayne Harlos,24
+CONEJOS,Governor,,UNI,Jeff Peckman / T.J. Cole,6
+CONEJOS,Governor,,AVP,Erik Underwood / Frank Atwood,7
+CONEJOS,Governor,,UAF,Greg Lopez / Taralyn Romero,126
+COSTILLA,Governor,,REP,Victor Marx / George Washington Markert,546
+COSTILLA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1188
+COSTILLA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,18
+COSTILLA,Governor,,LIB,Eric Mulder / Wayne Harlos,33
+COSTILLA,Governor,,UNI,Jeff Peckman / T.J. Cole,1
+COSTILLA,Governor,,AVP,Erik Underwood / Frank Atwood,4
+COSTILLA,Governor,,UAF,Greg Lopez / Taralyn Romero,66
+CROWLEY,Governor,,REP,Victor Marx / George Washington Markert,901
+CROWLEY,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,341
+CROWLEY,Governor,,ACN,Stephen T. Hamilton / James K Treibert,5
+CROWLEY,Governor,,LIB,Eric Mulder / Wayne Harlos,20
+CROWLEY,Governor,,UNI,Jeff Peckman / T.J. Cole,2
+CROWLEY,Governor,,AVP,Erik Underwood / Frank Atwood,7
+CROWLEY,Governor,,UAF,Greg Lopez / Taralyn Romero,65
+CUSTER,Governor,,REP,Victor Marx / George Washington Markert,1960
+CUSTER,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1038
+CUSTER,Governor,,ACN,Stephen T. Hamilton / James K Treibert,29
+CUSTER,Governor,,LIB,Eric Mulder / Wayne Harlos,51
+CUSTER,Governor,,UNI,Jeff Peckman / T.J. Cole,2
+CUSTER,Governor,,AVP,Erik Underwood / Frank Atwood,5
+CUSTER,Governor,,UAF,Greg Lopez / Taralyn Romero,102
+DELTA,Governor,,REP,Victor Marx / George Washington Markert,9609
+DELTA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,5787
+DELTA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,149
+DELTA,Governor,,LIB,Eric Mulder / Wayne Harlos,235
+DELTA,Governor,,UNI,Jeff Peckman / T.J. Cole,41
+DELTA,Governor,,AVP,Erik Underwood / Frank Atwood,36
+DELTA,Governor,,UAF,Greg Lopez / Taralyn Romero,356
+DENVER,Governor,,REP,Victor Marx / George Washington Markert,36096
+DENVER,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,259085
+DENVER,Governor,,ACN,Stephen T. Hamilton / James K Treibert,1024
+DENVER,Governor,,LIB,Eric Mulder / Wayne Harlos,4004
+DENVER,Governor,,UNI,Jeff Peckman / T.J. Cole,639
+DENVER,Governor,,AVP,Erik Underwood / Frank Atwood,1243
+DENVER,Governor,,UAF,Greg Lopez / Taralyn Romero,5249
+DOLORES,Governor,,REP,Victor Marx / George Washington Markert,865
+DOLORES,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,302
+DOLORES,Governor,,ACN,Stephen T. Hamilton / James K Treibert,16
+DOLORES,Governor,,LIB,Eric Mulder / Wayne Harlos,11
+DOLORES,Governor,,UNI,Jeff Peckman / T.J. Cole,2
+DOLORES,Governor,,AVP,Erik Underwood / Frank Atwood,4
+DOLORES,Governor,,UAF,Greg Lopez / Taralyn Romero,25
+DOUGLAS,Governor,,REP,Victor Marx / George Washington Markert,87273
+DOUGLAS,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,105081
+DOUGLAS,Governor,,ACN,Stephen T. Hamilton / James K Treibert,1430
+DOUGLAS,Governor,,LIB,Eric Mulder / Wayne Harlos,4158
+DOUGLAS,Governor,,UNI,Jeff Peckman / T.J. Cole,253
+DOUGLAS,Governor,,AVP,Erik Underwood / Frank Atwood,440
+DOUGLAS,Governor,,UAF,Greg Lopez / Taralyn Romero,7130
+EAGLE,Governor,,REP,Victor Marx / George Washington Markert,6714
+EAGLE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,15697
+EAGLE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,120
+EAGLE,Governor,,LIB,Eric Mulder / Wayne Harlos,397
+EAGLE,Governor,,UNI,Jeff Peckman / T.J. Cole,43
+EAGLE,Governor,,AVP,Erik Underwood / Frank Atwood,58
+EAGLE,Governor,,UAF,Greg Lopez / Taralyn Romero,366
+EL PASO,Governor,,REP,Victor Marx / George Washington Markert,138604
+EL PASO,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,156274
+EL PASO,Governor,,ACN,Stephen T. Hamilton / James K Treibert,2527
+EL PASO,Governor,,LIB,Eric Mulder / Wayne Harlos,5372
+EL PASO,Governor,,UNI,Jeff Peckman / T.J. Cole,693
+EL PASO,Governor,,AVP,Erik Underwood / Frank Atwood,1127
+EL PASO,Governor,,UAF,Greg Lopez / Taralyn Romero,10631
+ELBERT,Governor,,REP,Victor Marx / George Washington Markert,10849
+ELBERT,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,4579
+ELBERT,Governor,,ACN,Stephen T. Hamilton / James K Treibert,201
+ELBERT,Governor,,LIB,Eric Mulder / Wayne Harlos,346
+ELBERT,Governor,,UNI,Jeff Peckman / T.J. Cole,26
+ELBERT,Governor,,AVP,Erik Underwood / Frank Atwood,46
+ELBERT,Governor,,UAF,Greg Lopez / Taralyn Romero,1214
+FREMONT,Governor,,REP,Victor Marx / George Washington Markert,12281
+FREMONT,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,6833
+FREMONT,Governor,,ACN,Stephen T. Hamilton / James K Treibert,190
+FREMONT,Governor,,LIB,Eric Mulder / Wayne Harlos,258
+FREMONT,Governor,,UNI,Jeff Peckman / T.J. Cole,52
+FREMONT,Governor,,AVP,Erik Underwood / Frank Atwood,33
+FREMONT,Governor,,UAF,Greg Lopez / Taralyn Romero,504
+GARFIELD,Governor,,REP,Victor Marx / George Washington Markert,9835
+GARFIELD,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,14430
+GARFIELD,Governor,,ACN,Stephen T. Hamilton / James K Treibert,193
+GARFIELD,Governor,,LIB,Eric Mulder / Wayne Harlos,354
+GARFIELD,Governor,,UNI,Jeff Peckman / T.J. Cole,64
+GARFIELD,Governor,,AVP,Erik Underwood / Frank Atwood,84
+GARFIELD,Governor,,UAF,Greg Lopez / Taralyn Romero,417
+GILPIN,Governor,,REP,Victor Marx / George Washington Markert,1182
+GILPIN,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,2030
+GILPIN,Governor,,ACN,Stephen T. Hamilton / James K Treibert,39
+GILPIN,Governor,,LIB,Eric Mulder / Wayne Harlos,102
+GILPIN,Governor,,UNI,Jeff Peckman / T.J. Cole,6
+GILPIN,Governor,,AVP,Erik Underwood / Frank Atwood,14
+GILPIN,Governor,,UAF,Greg Lopez / Taralyn Romero,113
+GRAND,Governor,,REP,Victor Marx / George Washington Markert,3641
+GRAND,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,4582
+GRAND,Governor,,ACN,Stephen T. Hamilton / James K Treibert,91
+GRAND,Governor,,LIB,Eric Mulder / Wayne Harlos,195
+GRAND,Governor,,UNI,Jeff Peckman / T.J. Cole,14
+GRAND,Governor,,AVP,Erik Underwood / Frank Atwood,35
+GRAND,Governor,,UAF,Greg Lopez / Taralyn Romero,242
+GUNNISON,Governor,,REP,Victor Marx / George Washington Markert,2487
+GUNNISON,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,6438
+GUNNISON,Governor,,ACN,Stephen T. Hamilton / James K Treibert,55
+GUNNISON,Governor,,LIB,Eric Mulder / Wayne Harlos,167
+GUNNISON,Governor,,UNI,Jeff Peckman / T.J. Cole,15
+GUNNISON,Governor,,AVP,Erik Underwood / Frank Atwood,37
+GUNNISON,Governor,,UAF,Greg Lopez / Taralyn Romero,225
+HINSDALE,Governor,,REP,Victor Marx / George Washington Markert,238
+HINSDALE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,228
+HINSDALE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,4
+HINSDALE,Governor,,LIB,Eric Mulder / Wayne Harlos,17
+HINSDALE,Governor,,UNI,Jeff Peckman / T.J. Cole,2
+HINSDALE,Governor,,AVP,Erik Underwood / Frank Atwood,0
+HINSDALE,Governor,,UAF,Greg Lopez / Taralyn Romero,11
+HUERFANO,Governor,,REP,Victor Marx / George Washington Markert,1694
+HUERFANO,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1844
+HUERFANO,Governor,,ACN,Stephen T. Hamilton / James K Treibert,29
+HUERFANO,Governor,,LIB,Eric Mulder / Wayne Harlos,37
+HUERFANO,Governor,,UNI,Jeff Peckman / T.J. Cole,10
+HUERFANO,Governor,,AVP,Erik Underwood / Frank Atwood,13
+HUERFANO,Governor,,UAF,Greg Lopez / Taralyn Romero,140
+JACKSON,Governor,,REP,Victor Marx / George Washington Markert,444
+JACKSON,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,143
+JACKSON,Governor,,ACN,Stephen T. Hamilton / James K Treibert,3
+JACKSON,Governor,,LIB,Eric Mulder / Wayne Harlos,17
+JACKSON,Governor,,UNI,Jeff Peckman / T.J. Cole,0
+JACKSON,Governor,,AVP,Erik Underwood / Frank Atwood,1
+JACKSON,Governor,,UAF,Greg Lopez / Taralyn Romero,33
+JEFFERSON,Governor,,REP,Victor Marx / George Washington Markert,89161
+JEFFERSON,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,199897
+JEFFERSON,Governor,,ACN,Stephen T. Hamilton / James K Treibert,2050
+JEFFERSON,Governor,,LIB,Eric Mulder / Wayne Harlos,5901
+JEFFERSON,Governor,,UNI,Jeff Peckman / T.J. Cole,858
+JEFFERSON,Governor,,AVP,Erik Underwood / Frank Atwood,1108
+JEFFERSON,Governor,,UAF,Greg Lopez / Taralyn Romero,9453
+KIOWA,Governor,,REP,Victor Marx / George Washington Markert,546
+KIOWA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,77
+KIOWA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,4
+KIOWA,Governor,,LIB,Eric Mulder / Wayne Harlos,7
+KIOWA,Governor,,UNI,Jeff Peckman / T.J. Cole,0
+KIOWA,Governor,,AVP,Erik Underwood / Frank Atwood,5
+KIOWA,Governor,,UAF,Greg Lopez / Taralyn Romero,52
+KIT CARSON,Governor,,REP,Victor Marx / George Washington Markert,2098
+KIT CARSON,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,537
+KIT CARSON,Governor,,ACN,Stephen T. Hamilton / James K Treibert,20
+KIT CARSON,Governor,,LIB,Eric Mulder / Wayne Harlos,46
+KIT CARSON,Governor,,UNI,Jeff Peckman / T.J. Cole,0
+KIT CARSON,Governor,,AVP,Erik Underwood / Frank Atwood,4
+KIT CARSON,Governor,,UAF,Greg Lopez / Taralyn Romero,205
+LA PLATA,Governor,,REP,Victor Marx / George Washington Markert,9655
+LA PLATA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,19185
+LA PLATA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,95
+LA PLATA,Governor,,LIB,Eric Mulder / Wayne Harlos,427
+LA PLATA,Governor,,UNI,Jeff Peckman / T.J. Cole,51
+LA PLATA,Governor,,AVP,Erik Underwood / Frank Atwood,107
+LA PLATA,Governor,,UAF,Greg Lopez / Taralyn Romero,462
+LAKE,Governor,,REP,Victor Marx / George Washington Markert,1029
+LAKE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,2103
+LAKE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,21
+LAKE,Governor,,LIB,Eric Mulder / Wayne Harlos,86
+LAKE,Governor,,UNI,Jeff Peckman / T.J. Cole,10
+LAKE,Governor,,AVP,Erik Underwood / Frank Atwood,10
+LAKE,Governor,,UAF,Greg Lopez / Taralyn Romero,100
+LARIMER,Governor,,REP,Victor Marx / George Washington Markert,59482
+LARIMER,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,123664
+LARIMER,Governor,,ACN,Stephen T. Hamilton / James K Treibert,1260
+LARIMER,Governor,,LIB,Eric Mulder / Wayne Harlos,3359
+LARIMER,Governor,,UNI,Jeff Peckman / T.J. Cole,435
+LARIMER,Governor,,AVP,Erik Underwood / Frank Atwood,819
+LARIMER,Governor,,UAF,Greg Lopez / Taralyn Romero,4756
+LAS ANIMAS,Governor,,REP,Victor Marx / George Washington Markert,3098
+LAS ANIMAS,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,3082
+LAS ANIMAS,Governor,,ACN,Stephen T. Hamilton / James K Treibert,52
+LAS ANIMAS,Governor,,LIB,Eric Mulder / Wayne Harlos,63
+LAS ANIMAS,Governor,,UNI,Jeff Peckman / T.J. Cole,9
+LAS ANIMAS,Governor,,AVP,Erik Underwood / Frank Atwood,23
+LAS ANIMAS,Governor,,UAF,Greg Lopez / Taralyn Romero,235
+LINCOLN,Governor,,REP,Victor Marx / George Washington Markert,1250
+LINCOLN,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,417
+LINCOLN,Governor,,ACN,Stephen T. Hamilton / James K Treibert,23
+LINCOLN,Governor,,LIB,Eric Mulder / Wayne Harlos,24
+LINCOLN,Governor,,UNI,Jeff Peckman / T.J. Cole,3
+LINCOLN,Governor,,AVP,Erik Underwood / Frank Atwood,4
+LINCOLN,Governor,,UAF,Greg Lopez / Taralyn Romero,242
+LOGAN,Governor,,REP,Victor Marx / George Washington Markert,5284
+LOGAN,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1965
+LOGAN,Governor,,ACN,Stephen T. Hamilton / James K Treibert,71
+LOGAN,Governor,,LIB,Eric Mulder / Wayne Harlos,117
+LOGAN,Governor,,UNI,Jeff Peckman / T.J. Cole,24
+LOGAN,Governor,,AVP,Erik Underwood / Frank Atwood,17
+LOGAN,Governor,,UAF,Greg Lopez / Taralyn Romero,325
+MESA,Governor,,REP,Victor Marx / George Washington Markert,40057
+MESA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,32342
+MESA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,550
+MESA,Governor,,LIB,Eric Mulder / Wayne Harlos,1154
+MESA,Governor,,UNI,Jeff Peckman / T.J. Cole,131
+MESA,Governor,,AVP,Erik Underwood / Frank Atwood,235
+MESA,Governor,,UAF,Greg Lopez / Taralyn Romero,1790
+MINERAL,Governor,,REP,Victor Marx / George Washington Markert,300
+MINERAL,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,286
+MINERAL,Governor,,ACN,Stephen T. Hamilton / James K Treibert,9
+MINERAL,Governor,,LIB,Eric Mulder / Wayne Harlos,8
+MINERAL,Governor,,UNI,Jeff Peckman / T.J. Cole,1
+MINERAL,Governor,,AVP,Erik Underwood / Frank Atwood,0
+MINERAL,Governor,,UAF,Greg Lopez / Taralyn Romero,34
+MOFFAT,Governor,,REP,Victor Marx / George Washington Markert,3711
+MOFFAT,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1181
+MOFFAT,Governor,,ACN,Stephen T. Hamilton / James K Treibert,58
+MOFFAT,Governor,,LIB,Eric Mulder / Wayne Harlos,83
+MOFFAT,Governor,,UNI,Jeff Peckman / T.J. Cole,9
+MOFFAT,Governor,,AVP,Erik Underwood / Frank Atwood,11
+MOFFAT,Governor,,UAF,Greg Lopez / Taralyn Romero,256
+MONTEZUMA,Governor,,REP,Victor Marx / George Washington Markert,6551
+MONTEZUMA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,5444
+MONTEZUMA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,95
+MONTEZUMA,Governor,,LIB,Eric Mulder / Wayne Harlos,161
+MONTEZUMA,Governor,,UNI,Jeff Peckman / T.J. Cole,32
+MONTEZUMA,Governor,,AVP,Erik Underwood / Frank Atwood,42
+MONTEZUMA,Governor,,UAF,Greg Lopez / Taralyn Romero,243
+MONTROSE,Governor,,REP,Victor Marx / George Washington Markert,12253
+MONTROSE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,8150
+MONTROSE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,155
+MONTROSE,Governor,,LIB,Eric Mulder / Wayne Harlos,267
+MONTROSE,Governor,,UNI,Jeff Peckman / T.J. Cole,34
+MONTROSE,Governor,,AVP,Erik Underwood / Frank Atwood,45
+MONTROSE,Governor,,UAF,Greg Lopez / Taralyn Romero,418
+MORGAN,Governor,,REP,Victor Marx / George Washington Markert,6036
+MORGAN,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,3349
+MORGAN,Governor,,ACN,Stephen T. Hamilton / James K Treibert,90
+MORGAN,Governor,,LIB,Eric Mulder / Wayne Harlos,172
+MORGAN,Governor,,UNI,Jeff Peckman / T.J. Cole,23
+MORGAN,Governor,,AVP,Erik Underwood / Frank Atwood,33
+MORGAN,Governor,,UAF,Greg Lopez / Taralyn Romero,492
+OTERO,Governor,,REP,Victor Marx / George Washington Markert,3979
+OTERO,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,2723
+OTERO,Governor,,ACN,Stephen T. Hamilton / James K Treibert,68
+OTERO,Governor,,LIB,Eric Mulder / Wayne Harlos,77
+OTERO,Governor,,UNI,Jeff Peckman / T.J. Cole,13
+OTERO,Governor,,AVP,Erik Underwood / Frank Atwood,22
+OTERO,Governor,,UAF,Greg Lopez / Taralyn Romero,232
+OURAY,Governor,,REP,Victor Marx / George Washington Markert,1168
+OURAY,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,2227
+OURAY,Governor,,ACN,Stephen T. Hamilton / James K Treibert,7
+OURAY,Governor,,LIB,Eric Mulder / Wayne Harlos,53
+OURAY,Governor,,UNI,Jeff Peckman / T.J. Cole,9
+OURAY,Governor,,AVP,Erik Underwood / Frank Atwood,9
+OURAY,Governor,,UAF,Greg Lopez / Taralyn Romero,61
+PARK,Governor,,REP,Victor Marx / George Washington Markert,4636
+PARK,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,4335
+PARK,Governor,,ACN,Stephen T. Hamilton / James K Treibert,97
+PARK,Governor,,LIB,Eric Mulder / Wayne Harlos,216
+PARK,Governor,,UNI,Jeff Peckman / T.J. Cole,17
+PARK,Governor,,AVP,Erik Underwood / Frank Atwood,31
+PARK,Governor,,UAF,Greg Lopez / Taralyn Romero,451
+PHILLIPS,Governor,,REP,Victor Marx / George Washington Markert,1309
+PHILLIPS,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,440
+PHILLIPS,Governor,,ACN,Stephen T. Hamilton / James K Treibert,19
+PHILLIPS,Governor,,LIB,Eric Mulder / Wayne Harlos,33
+PHILLIPS,Governor,,UNI,Jeff Peckman / T.J. Cole,3
+PHILLIPS,Governor,,AVP,Erik Underwood / Frank Atwood,6
+PHILLIPS,Governor,,UAF,Greg Lopez / Taralyn Romero,104
+PITKIN,Governor,,REP,Victor Marx / George Washington Markert,1863
+PITKIN,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,6961
+PITKIN,Governor,,ACN,Stephen T. Hamilton / James K Treibert,28
+PITKIN,Governor,,LIB,Eric Mulder / Wayne Harlos,115
+PITKIN,Governor,,UNI,Jeff Peckman / T.J. Cole,13
+PITKIN,Governor,,AVP,Erik Underwood / Frank Atwood,17
+PITKIN,Governor,,UAF,Greg Lopez / Taralyn Romero,93
+PROWERS,Governor,,REP,Victor Marx / George Washington Markert,2508
+PROWERS,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1216
+PROWERS,Governor,,ACN,Stephen T. Hamilton / James K Treibert,33
+PROWERS,Governor,,LIB,Eric Mulder / Wayne Harlos,33
+PROWERS,Governor,,UNI,Jeff Peckman / T.J. Cole,11
+PROWERS,Governor,,AVP,Erik Underwood / Frank Atwood,9
+PROWERS,Governor,,UAF,Greg Lopez / Taralyn Romero,182
+PUEBLO,Governor,,REP,Victor Marx / George Washington Markert,29341
+PUEBLO,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,35711
+PUEBLO,Governor,,ACN,Stephen T. Hamilton / James K Treibert,429
+PUEBLO,Governor,,LIB,Eric Mulder / Wayne Harlos,731
+PUEBLO,Governor,,UNI,Jeff Peckman / T.J. Cole,141
+PUEBLO,Governor,,AVP,Erik Underwood / Frank Atwood,228
+PUEBLO,Governor,,UAF,Greg Lopez / Taralyn Romero,2002
+RIO BLANCO,Governor,,REP,Victor Marx / George Washington Markert,2235
+RIO BLANCO,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,518
+RIO BLANCO,Governor,,ACN,Stephen T. Hamilton / James K Treibert,17
+RIO BLANCO,Governor,,LIB,Eric Mulder / Wayne Harlos,34
+RIO BLANCO,Governor,,UNI,Jeff Peckman / T.J. Cole,5
+RIO BLANCO,Governor,,AVP,Erik Underwood / Frank Atwood,5
+RIO BLANCO,Governor,,UAF,Greg Lopez / Taralyn Romero,101
+RIO GRANDE,Governor,,REP,Victor Marx / George Washington Markert,2436
+RIO GRANDE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,2142
+RIO GRANDE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,36
+RIO GRANDE,Governor,,LIB,Eric Mulder / Wayne Harlos,49
+RIO GRANDE,Governor,,UNI,Jeff Peckman / T.J. Cole,12
+RIO GRANDE,Governor,,AVP,Erik Underwood / Frank Atwood,8
+RIO GRANDE,Governor,,UAF,Greg Lopez / Taralyn Romero,164
+ROUTT,Governor,,REP,Victor Marx / George Washington Markert,3735
+ROUTT,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,9193
+ROUTT,Governor,,ACN,Stephen T. Hamilton / James K Treibert,74
+ROUTT,Governor,,LIB,Eric Mulder / Wayne Harlos,247
+ROUTT,Governor,,UNI,Jeff Peckman / T.J. Cole,25
+ROUTT,Governor,,AVP,Erik Underwood / Frank Atwood,31
+ROUTT,Governor,,UAF,Greg Lopez / Taralyn Romero,393
+SAGUACHE,Governor,,REP,Victor Marx / George Washington Markert,1014
+SAGUACHE,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,1647
+SAGUACHE,Governor,,ACN,Stephen T. Hamilton / James K Treibert,22
+SAGUACHE,Governor,,LIB,Eric Mulder / Wayne Harlos,44
+SAGUACHE,Governor,,UNI,Jeff Peckman / T.J. Cole,14
+SAGUACHE,Governor,,AVP,Erik Underwood / Frank Atwood,10
+SAGUACHE,Governor,,UAF,Greg Lopez / Taralyn Romero,63
+SAN JUAN,Governor,,REP,Victor Marx / George Washington Markert,148
+SAN JUAN,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,398
+SAN JUAN,Governor,,ACN,Stephen T. Hamilton / James K Treibert,5
+SAN JUAN,Governor,,LIB,Eric Mulder / Wayne Harlos,9
+SAN JUAN,Governor,,UNI,Jeff Peckman / T.J. Cole,1
+SAN JUAN,Governor,,AVP,Erik Underwood / Frank Atwood,3
+SAN JUAN,Governor,,UAF,Greg Lopez / Taralyn Romero,11
+SAN MIGUEL,Governor,,REP,Victor Marx / George Washington Markert,811
+SAN MIGUEL,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,3118
+SAN MIGUEL,Governor,,ACN,Stephen T. Hamilton / James K Treibert,22
+SAN MIGUEL,Governor,,LIB,Eric Mulder / Wayne Harlos,73
+SAN MIGUEL,Governor,,UNI,Jeff Peckman / T.J. Cole,12
+SAN MIGUEL,Governor,,AVP,Erik Underwood / Frank Atwood,9
+SAN MIGUEL,Governor,,UAF,Greg Lopez / Taralyn Romero,46
+SEDGWICK,Governor,,REP,Victor Marx / George Washington Markert,725
+SEDGWICK,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,256
+SEDGWICK,Governor,,ACN,Stephen T. Hamilton / James K Treibert,14
+SEDGWICK,Governor,,LIB,Eric Mulder / Wayne Harlos,11
+SEDGWICK,Governor,,UNI,Jeff Peckman / T.J. Cole,2
+SEDGWICK,Governor,,AVP,Erik Underwood / Frank Atwood,6
+SEDGWICK,Governor,,UAF,Greg Lopez / Taralyn Romero,61
+SUMMIT,Governor,,REP,Victor Marx / George Washington Markert,3132
+SUMMIT,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,10728
+SUMMIT,Governor,,ACN,Stephen T. Hamilton / James K Treibert,54
+SUMMIT,Governor,,LIB,Eric Mulder / Wayne Harlos,301
+SUMMIT,Governor,,UNI,Jeff Peckman / T.J. Cole,28
+SUMMIT,Governor,,AVP,Erik Underwood / Frank Atwood,46
+SUMMIT,Governor,,UAF,Greg Lopez / Taralyn Romero,283
+TELLER,Governor,,REP,Victor Marx / George Washington Markert,8076
+TELLER,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,4795
+TELLER,Governor,,ACN,Stephen T. Hamilton / James K Treibert,103
+TELLER,Governor,,LIB,Eric Mulder / Wayne Harlos,237
+TELLER,Governor,,UNI,Jeff Peckman / T.J. Cole,26
+TELLER,Governor,,AVP,Erik Underwood / Frank Atwood,19
+TELLER,Governor,,UAF,Greg Lopez / Taralyn Romero,432
+WASHINGTON,Governor,,REP,Victor Marx / George Washington Markert,1590
+WASHINGTON,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,348
+WASHINGTON,Governor,,ACN,Stephen T. Hamilton / James K Treibert,21
+WASHINGTON,Governor,,LIB,Eric Mulder / Wayne Harlos,45
+WASHINGTON,Governor,,UNI,Jeff Peckman / T.J. Cole,6
+WASHINGTON,Governor,,AVP,Erik Underwood / Frank Atwood,6
+WASHINGTON,Governor,,UAF,Greg Lopez / Taralyn Romero,225
+WELD,Governor,,REP,Victor Marx / George Washington Markert,69420
+WELD,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,68975
+WELD,Governor,,ACN,Stephen T. Hamilton / James K Treibert,1469
+WELD,Governor,,LIB,Eric Mulder / Wayne Harlos,2866
+WELD,Governor,,UNI,Jeff Peckman / T.J. Cole,331
+WELD,Governor,,AVP,Erik Underwood / Frank Atwood,540
+WELD,Governor,,UAF,Greg Lopez / Taralyn Romero,5070
+YUMA,Governor,,REP,Victor Marx / George Washington Markert,2572
+YUMA,Governor,,DEM,Phil Weiser / Lesley Dahlkemper,797
+YUMA,Governor,,ACN,Stephen T. Hamilton / James K Treibert,24
+YUMA,Governor,,LIB,Eric Mulder / Wayne Harlos,67
+YUMA,Governor,,UNI,Jeff Peckman / T.J. Cole,8
+YUMA,Governor,,AVP,Erik Underwood / Frank Atwood,3
+YUMA,Governor,,UAF,Greg Lopez / Taralyn Romero,252
+ADAMS,Secretary of State,,DEM,Amanda Gonzalez,124797
+ADAMS,Secretary of State,,REP,James Wiley,65315
+ADAMS,Secretary of State,,LIB,Sean Vadney,3431
+ADAMS,Secretary of State,,ACN,Amanda Campbell,1962
+ADAMS,Secretary of State,,FWD,Celeste Landry,1199
+ALAMOSA,Secretary of State,,DEM,Amanda Gonzalez,3168
+ALAMOSA,Secretary of State,,REP,James Wiley,2713
+ALAMOSA,Secretary of State,,LIB,Sean Vadney,70
+ALAMOSA,Secretary of State,,ACN,Amanda Campbell,49
+ALAMOSA,Secretary of State,,FWD,Celeste Landry,26
+ARAPAHOE,Secretary of State,,DEM,Amanda Gonzalez,174453
+ARAPAHOE,Secretary of State,,REP,James Wiley,83617
+ARAPAHOE,Secretary of State,,LIB,Sean Vadney,4014
+ARAPAHOE,Secretary of State,,ACN,Amanda Campbell,1791
+ARAPAHOE,Secretary of State,,FWD,Celeste Landry,1591
+ARCHULETA,Secretary of State,,DEM,Amanda Gonzalez,3494
+ARCHULETA,Secretary of State,,REP,James Wiley,3725
+ARCHULETA,Secretary of State,,LIB,Sean Vadney,112
+ARCHULETA,Secretary of State,,ACN,Amanda Campbell,57
+ARCHULETA,Secretary of State,,FWD,Celeste Landry,43
+BACA,Secretary of State,,DEM,Amanda Gonzalez,253
+BACA,Secretary of State,,REP,James Wiley,1244
+BACA,Secretary of State,,LIB,Sean Vadney,28
+BACA,Secretary of State,,ACN,Amanda Campbell,18
+BACA,Secretary of State,,FWD,Celeste Landry,7
+BENT,Secretary of State,,DEM,Amanda Gonzalez,523
+BENT,Secretary of State,,REP,James Wiley,1057
+BENT,Secretary of State,,LIB,Sean Vadney,18
+BENT,Secretary of State,,ACN,Amanda Campbell,32
+BENT,Secretary of State,,FWD,Celeste Landry,10
+BOULDER,Secretary of State,,DEM,Amanda Gonzalez,137107
+BOULDER,Secretary of State,,REP,James Wiley,28779
+BOULDER,Secretary of State,,LIB,Sean Vadney,2431
+BOULDER,Secretary of State,,ACN,Amanda Campbell,740
+BOULDER,Secretary of State,,FWD,Celeste Landry,1985
+BROOMFIELD,Secretary of State,,DEM,Amanda Gonzalez,27208
+BROOMFIELD,Secretary of State,,REP,James Wiley,11506
+BROOMFIELD,Secretary of State,,LIB,Sean Vadney,556
+BROOMFIELD,Secretary of State,,ACN,Amanda Campbell,218
+BROOMFIELD,Secretary of State,,FWD,Celeste Landry,327
+CHAFFEE,Secretary of State,,DEM,Amanda Gonzalez,7692
+CHAFFEE,Secretary of State,,REP,James Wiley,4719
+CHAFFEE,Secretary of State,,LIB,Sean Vadney,234
+CHAFFEE,Secretary of State,,ACN,Amanda Campbell,100
+CHAFFEE,Secretary of State,,FWD,Celeste Landry,68
+CHEYENNE,Secretary of State,,DEM,Amanda Gonzalez,109
+CHEYENNE,Secretary of State,,REP,James Wiley,733
+CHEYENNE,Secretary of State,,LIB,Sean Vadney,2
+CHEYENNE,Secretary of State,,ACN,Amanda Campbell,8
+CHEYENNE,Secretary of State,,FWD,Celeste Landry,4
+CLEAR CREEK,Secretary of State,,DEM,Amanda Gonzalez,3069
+CLEAR CREEK,Secretary of State,,REP,James Wiley,1723
+CLEAR CREEK,Secretary of State,,LIB,Sean Vadney,125
+CLEAR CREEK,Secretary of State,,ACN,Amanda Campbell,45
+CLEAR CREEK,Secretary of State,,FWD,Celeste Landry,33
+CONEJOS,Secretary of State,,DEM,Amanda Gonzalez,1604
+CONEJOS,Secretary of State,,REP,James Wiley,1798
+CONEJOS,Secretary of State,,LIB,Sean Vadney,25
+CONEJOS,Secretary of State,,ACN,Amanda Campbell,48
+CONEJOS,Secretary of State,,FWD,Celeste Landry,6
+COSTILLA,Secretary of State,,DEM,Amanda Gonzalez,1191
+COSTILLA,Secretary of State,,REP,James Wiley,570
+COSTILLA,Secretary of State,,LIB,Sean Vadney,32
+COSTILLA,Secretary of State,,ACN,Amanda Campbell,22
+COSTILLA,Secretary of State,,FWD,Celeste Landry,5
+CROWLEY,Secretary of State,,DEM,Amanda Gonzalez,354
+CROWLEY,Secretary of State,,REP,James Wiley,911
+CROWLEY,Secretary of State,,LIB,Sean Vadney,20
+CROWLEY,Secretary of State,,ACN,Amanda Campbell,19
+CROWLEY,Secretary of State,,FWD,Celeste Landry,8
+CUSTER,Secretary of State,,DEM,Amanda Gonzalez,1016
+CUSTER,Secretary of State,,REP,James Wiley,2024
+CUSTER,Secretary of State,,LIB,Sean Vadney,50
+CUSTER,Secretary of State,,ACN,Amanda Campbell,41
+CUSTER,Secretary of State,,FWD,Celeste Landry,19
+DELTA,Secretary of State,,DEM,Amanda Gonzalez,5633
+DELTA,Secretary of State,,REP,James Wiley,9965
+DELTA,Secretary of State,,LIB,Sean Vadney,248
+DELTA,Secretary of State,,ACN,Amanda Campbell,216
+DELTA,Secretary of State,,FWD,Celeste Landry,98
+DENVER,Secretary of State,,DEM,Amanda Gonzalez,254812
+DENVER,Secretary of State,,REP,James Wiley,44192
+DENVER,Secretary of State,,LIB,Sean Vadney,3599
+DENVER,Secretary of State,,ACN,Amanda Campbell,1392
+DENVER,Secretary of State,,FWD,Celeste Landry,1787
+DOLORES,Secretary of State,,DEM,Amanda Gonzalez,290
+DOLORES,Secretary of State,,REP,James Wiley,893
+DOLORES,Secretary of State,,LIB,Sean Vadney,13
+DOLORES,Secretary of State,,ACN,Amanda Campbell,13
+DOLORES,Secretary of State,,FWD,Celeste Landry,5
+DOUGLAS,Secretary of State,,DEM,Amanda Gonzalez,99506
+DOUGLAS,Secretary of State,,REP,James Wiley,97586
+DOUGLAS,Secretary of State,,LIB,Sean Vadney,3284
+DOUGLAS,Secretary of State,,ACN,Amanda Campbell,1176
+DOUGLAS,Secretary of State,,FWD,Celeste Landry,1038
+EAGLE,Secretary of State,,DEM,Amanda Gonzalez,15106
+EAGLE,Secretary of State,,REP,James Wiley,7327
+EAGLE,Secretary of State,,LIB,Sean Vadney,416
+EAGLE,Secretary of State,,ACN,Amanda Campbell,131
+EAGLE,Secretary of State,,FWD,Celeste Landry,121
+EL PASO,Secretary of State,,DEM,Amanda Gonzalez,154506
+EL PASO,Secretary of State,,REP,James Wiley,147049
+EL PASO,Secretary of State,,LIB,Sean Vadney,5821
+EL PASO,Secretary of State,,ACN,Amanda Campbell,3571
+EL PASO,Secretary of State,,FWD,Celeste Landry,2266
+ELBERT,Secretary of State,,DEM,Amanda Gonzalez,4403
+ELBERT,Secretary of State,,REP,James Wiley,12045
+ELBERT,Secretary of State,,LIB,Sean Vadney,355
+ELBERT,Secretary of State,,ACN,Amanda Campbell,212
+ELBERT,Secretary of State,,FWD,Celeste Landry,86
+FREMONT,Secretary of State,,DEM,Amanda Gonzalez,6636
+FREMONT,Secretary of State,,REP,James Wiley,12536
+FREMONT,Secretary of State,,LIB,Sean Vadney,307
+FREMONT,Secretary of State,,ACN,Amanda Campbell,254
+FREMONT,Secretary of State,,FWD,Celeste Landry,106
+GARFIELD,Secretary of State,,DEM,Amanda Gonzalez,14055
+GARFIELD,Secretary of State,,REP,James Wiley,10368
+GARFIELD,Secretary of State,,LIB,Sean Vadney,377
+GARFIELD,Secretary of State,,ACN,Amanda Campbell,258
+GARFIELD,Secretary of State,,FWD,Celeste Landry,126
+GILPIN,Secretary of State,,DEM,Amanda Gonzalez,1952
+GILPIN,Secretary of State,,REP,James Wiley,1303
+GILPIN,Secretary of State,,LIB,Sean Vadney,101
+GILPIN,Secretary of State,,ACN,Amanda Campbell,46
+GILPIN,Secretary of State,,FWD,Celeste Landry,22
+GRAND,Secretary of State,,DEM,Amanda Gonzalez,4376
+GRAND,Secretary of State,,REP,James Wiley,3916
+GRAND,Secretary of State,,LIB,Sean Vadney,189
+GRAND,Secretary of State,,ACN,Amanda Campbell,81
+GRAND,Secretary of State,,FWD,Celeste Landry,61
+GUNNISON,Secretary of State,,DEM,Amanda Gonzalez,6303
+GUNNISON,Secretary of State,,REP,James Wiley,2677
+GUNNISON,Secretary of State,,LIB,Sean Vadney,184
+GUNNISON,Secretary of State,,ACN,Amanda Campbell,64
+GUNNISON,Secretary of State,,FWD,Celeste Landry,73
+HINSDALE,Secretary of State,,DEM,Amanda Gonzalez,221
+HINSDALE,Secretary of State,,REP,James Wiley,257
+HINSDALE,Secretary of State,,LIB,Sean Vadney,11
+HINSDALE,Secretary of State,,ACN,Amanda Campbell,10
+HINSDALE,Secretary of State,,FWD,Celeste Landry,2
+HUERFANO,Secretary of State,,DEM,Amanda Gonzalez,1808
+HUERFANO,Secretary of State,,REP,James Wiley,1723
+HUERFANO,Secretary of State,,LIB,Sean Vadney,51
+HUERFANO,Secretary of State,,ACN,Amanda Campbell,58
+HUERFANO,Secretary of State,,FWD,Celeste Landry,18
+JACKSON,Secretary of State,,DEM,Amanda Gonzalez,130
+JACKSON,Secretary of State,,REP,James Wiley,478
+JACKSON,Secretary of State,,LIB,Sean Vadney,10
+JACKSON,Secretary of State,,ACN,Amanda Campbell,3
+JACKSON,Secretary of State,,FWD,Celeste Landry,6
+JEFFERSON,Secretary of State,,DEM,Amanda Gonzalez,195342
+JEFFERSON,Secretary of State,,REP,James Wiley,101668
+JEFFERSON,Secretary of State,,LIB,Sean Vadney,5197
+JEFFERSON,Secretary of State,,ACN,Amanda Campbell,2283
+JEFFERSON,Secretary of State,,FWD,Celeste Landry,2056
+KIOWA,Secretary of State,,DEM,Amanda Gonzalez,88
+KIOWA,Secretary of State,,REP,James Wiley,582
+KIOWA,Secretary of State,,LIB,Sean Vadney,5
+KIOWA,Secretary of State,,ACN,Amanda Campbell,8
+KIOWA,Secretary of State,,FWD,Celeste Landry,5
+KIT CARSON,Secretary of State,,DEM,Amanda Gonzalez,486
+KIT CARSON,Secretary of State,,REP,James Wiley,2317
+KIT CARSON,Secretary of State,,LIB,Sean Vadney,57
+KIT CARSON,Secretary of State,,ACN,Amanda Campbell,31
+KIT CARSON,Secretary of State,,FWD,Celeste Landry,13
+LA PLATA,Secretary of State,,DEM,Amanda Gonzalez,18695
+LA PLATA,Secretary of State,,REP,James Wiley,9958
+LA PLATA,Secretary of State,,LIB,Sean Vadney,457
+LA PLATA,Secretary of State,,ACN,Amanda Campbell,183
+LA PLATA,Secretary of State,,FWD,Celeste Landry,153
+LAKE,Secretary of State,,DEM,Amanda Gonzalez,2086
+LAKE,Secretary of State,,REP,James Wiley,1051
+LAKE,Secretary of State,,LIB,Sean Vadney,98
+LAKE,Secretary of State,,ACN,Amanda Campbell,37
+LAKE,Secretary of State,,FWD,Celeste Landry,16
+LARIMER,Secretary of State,,DEM,Amanda Gonzalez,119839
+LARIMER,Secretary of State,,REP,James Wiley,64999
+LARIMER,Secretary of State,,LIB,Sean Vadney,3237
+LARIMER,Secretary of State,,ACN,Amanda Campbell,1465
+LARIMER,Secretary of State,,FWD,Celeste Landry,1576
+LAS ANIMAS,Secretary of State,,DEM,Amanda Gonzalez,3079
+LAS ANIMAS,Secretary of State,,REP,James Wiley,3181
+LAS ANIMAS,Secretary of State,,LIB,Sean Vadney,58
+LAS ANIMAS,Secretary of State,,ACN,Amanda Campbell,74
+LAS ANIMAS,Secretary of State,,FWD,Celeste Landry,31
+LINCOLN,Secretary of State,,DEM,Amanda Gonzalez,363
+LINCOLN,Secretary of State,,REP,James Wiley,1492
+LINCOLN,Secretary of State,,LIB,Sean Vadney,31
+LINCOLN,Secretary of State,,ACN,Amanda Campbell,36
+LINCOLN,Secretary of State,,FWD,Celeste Landry,9
+LOGAN,Secretary of State,,DEM,Amanda Gonzalez,1779
+LOGAN,Secretary of State,,REP,James Wiley,5676
+LOGAN,Secretary of State,,LIB,Sean Vadney,114
+LOGAN,Secretary of State,,ACN,Amanda Campbell,97
+LOGAN,Secretary of State,,FWD,Celeste Landry,33
+MESA,Secretary of State,,DEM,Amanda Gonzalez,31216
+MESA,Secretary of State,,REP,James Wiley,41227
+MESA,Secretary of State,,LIB,Sean Vadney,1199
+MESA,Secretary of State,,ACN,Amanda Campbell,891
+MESA,Secretary of State,,FWD,Celeste Landry,749
+MINERAL,Secretary of State,,DEM,Amanda Gonzalez,288
+MINERAL,Secretary of State,,REP,James Wiley,328
+MINERAL,Secretary of State,,LIB,Sean Vadney,6
+MINERAL,Secretary of State,,ACN,Amanda Campbell,5
+MINERAL,Secretary of State,,FWD,Celeste Landry,5
+MOFFAT,Secretary of State,,DEM,Amanda Gonzalez,1133
+MOFFAT,Secretary of State,,REP,James Wiley,3925
+MOFFAT,Secretary of State,,LIB,Sean Vadney,84
+MOFFAT,Secretary of State,,ACN,Amanda Campbell,88
+MOFFAT,Secretary of State,,FWD,Celeste Landry,28
+MONTEZUMA,Secretary of State,,DEM,Amanda Gonzalez,5438
+MONTEZUMA,Secretary of State,,REP,James Wiley,6663
+MONTEZUMA,Secretary of State,,LIB,Sean Vadney,185
+MONTEZUMA,Secretary of State,,ACN,Amanda Campbell,155
+MONTEZUMA,Secretary of State,,FWD,Celeste Landry,57
+MONTROSE,Secretary of State,,DEM,Amanda Gonzalez,7831
+MONTROSE,Secretary of State,,REP,James Wiley,12637
+MONTROSE,Secretary of State,,LIB,Sean Vadney,278
+MONTROSE,Secretary of State,,ACN,Amanda Campbell,228
+MONTROSE,Secretary of State,,FWD,Celeste Landry,92
+MORGAN,Secretary of State,,DEM,Amanda Gonzalez,3192
+MORGAN,Secretary of State,,REP,James Wiley,6582
+MORGAN,Secretary of State,,LIB,Sean Vadney,139
+MORGAN,Secretary of State,,ACN,Amanda Campbell,148
+MORGAN,Secretary of State,,FWD,Celeste Landry,46
+OTERO,Secretary of State,,DEM,Amanda Gonzalez,2726
+OTERO,Secretary of State,,REP,James Wiley,4072
+OTERO,Secretary of State,,LIB,Sean Vadney,78
+OTERO,Secretary of State,,ACN,Amanda Campbell,100
+OTERO,Secretary of State,,FWD,Celeste Landry,44
+OURAY,Secretary of State,,DEM,Amanda Gonzalez,2188
+OURAY,Secretary of State,,REP,James Wiley,1253
+OURAY,Secretary of State,,LIB,Sean Vadney,50
+OURAY,Secretary of State,,ACN,Amanda Campbell,20
+OURAY,Secretary of State,,FWD,Celeste Landry,23
+PARK,Secretary of State,,DEM,Amanda Gonzalez,4250
+PARK,Secretary of State,,REP,James Wiley,5137
+PARK,Secretary of State,,LIB,Sean Vadney,190
+PARK,Secretary of State,,ACN,Amanda Campbell,98
+PARK,Secretary of State,,FWD,Celeste Landry,55
+PHILLIPS,Secretary of State,,DEM,Amanda Gonzalez,396
+PHILLIPS,Secretary of State,,REP,James Wiley,1449
+PHILLIPS,Secretary of State,,LIB,Sean Vadney,29
+PHILLIPS,Secretary of State,,ACN,Amanda Campbell,12
+PHILLIPS,Secretary of State,,FWD,Celeste Landry,7
+PITKIN,Secretary of State,,DEM,Amanda Gonzalez,6756
+PITKIN,Secretary of State,,REP,James Wiley,2071
+PITKIN,Secretary of State,,LIB,Sean Vadney,123
+PITKIN,Secretary of State,,ACN,Amanda Campbell,35
+PITKIN,Secretary of State,,FWD,Celeste Landry,29
+PROWERS,Secretary of State,,DEM,Amanda Gonzalez,1148
+PROWERS,Secretary of State,,REP,James Wiley,2673
+PROWERS,Secretary of State,,LIB,Sean Vadney,38
+PROWERS,Secretary of State,,ACN,Amanda Campbell,52
+PROWERS,Secretary of State,,FWD,Celeste Landry,19
+PUEBLO,Secretary of State,,DEM,Amanda Gonzalez,36322
+PUEBLO,Secretary of State,,REP,James Wiley,30025
+PUEBLO,Secretary of State,,LIB,Sean Vadney,839
+PUEBLO,Secretary of State,,ACN,Amanda Campbell,811
+PUEBLO,Secretary of State,,FWD,Celeste Landry,391
+RIO BLANCO,Secretary of State,,DEM,Amanda Gonzalez,512
+RIO BLANCO,Secretary of State,,REP,James Wiley,2326
+RIO BLANCO,Secretary of State,,LIB,Sean Vadney,31
+RIO BLANCO,Secretary of State,,ACN,Amanda Campbell,35
+RIO BLANCO,Secretary of State,,FWD,Celeste Landry,10
+RIO GRANDE,Secretary of State,,DEM,Amanda Gonzalez,2097
+RIO GRANDE,Secretary of State,,REP,James Wiley,2576
+RIO GRANDE,Secretary of State,,LIB,Sean Vadney,55
+RIO GRANDE,Secretary of State,,ACN,Amanda Campbell,45
+RIO GRANDE,Secretary of State,,FWD,Celeste Landry,29
+ROUTT,Secretary of State,,DEM,Amanda Gonzalez,8848
+ROUTT,Secretary of State,,REP,James Wiley,4202
+ROUTT,Secretary of State,,LIB,Sean Vadney,266
+ROUTT,Secretary of State,,ACN,Amanda Campbell,91
+ROUTT,Secretary of State,,FWD,Celeste Landry,74
+SAGUACHE,Secretary of State,,DEM,Amanda Gonzalez,1650
+SAGUACHE,Secretary of State,,REP,James Wiley,1048
+SAGUACHE,Secretary of State,,LIB,Sean Vadney,40
+SAGUACHE,Secretary of State,,ACN,Amanda Campbell,29
+SAGUACHE,Secretary of State,,FWD,Celeste Landry,19
+SAN JUAN,Secretary of State,,DEM,Amanda Gonzalez,383
+SAN JUAN,Secretary of State,,REP,James Wiley,158
+SAN JUAN,Secretary of State,,LIB,Sean Vadney,13
+SAN JUAN,Secretary of State,,ACN,Amanda Campbell,6
+SAN JUAN,Secretary of State,,FWD,Celeste Landry,6
+SAN MIGUEL,Secretary of State,,DEM,Amanda Gonzalez,3037
+SAN MIGUEL,Secretary of State,,REP,James Wiley,870
+SAN MIGUEL,Secretary of State,,LIB,Sean Vadney,80
+SAN MIGUEL,Secretary of State,,ACN,Amanda Campbell,24
+SAN MIGUEL,Secretary of State,,FWD,Celeste Landry,14
+SEDGWICK,Secretary of State,,DEM,Amanda Gonzalez,236
+SEDGWICK,Secretary of State,,REP,James Wiley,780
+SEDGWICK,Secretary of State,,LIB,Sean Vadney,13
+SEDGWICK,Secretary of State,,ACN,Amanda Campbell,15
+SEDGWICK,Secretary of State,,FWD,Celeste Landry,9
+SUMMIT,Secretary of State,,DEM,Amanda Gonzalez,10200
+SUMMIT,Secretary of State,,REP,James Wiley,3602
+SUMMIT,Secretary of State,,LIB,Sean Vadney,285
+SUMMIT,Secretary of State,,ACN,Amanda Campbell,74
+SUMMIT,Secretary of State,,FWD,Celeste Landry,71
+TELLER,Secretary of State,,DEM,Amanda Gonzalez,4693
+TELLER,Secretary of State,,REP,James Wiley,8492
+TELLER,Secretary of State,,LIB,Sean Vadney,243
+TELLER,Secretary of State,,ACN,Amanda Campbell,109
+TELLER,Secretary of State,,FWD,Celeste Landry,74
+WASHINGTON,Secretary of State,,DEM,Amanda Gonzalez,319
+WASHINGTON,Secretary of State,,REP,James Wiley,1855
+WASHINGTON,Secretary of State,,LIB,Sean Vadney,37
+WASHINGTON,Secretary of State,,ACN,Amanda Campbell,24
+WASHINGTON,Secretary of State,,FWD,Celeste Landry,13
+WELD,Secretary of State,,DEM,Amanda Gonzalez,67208
+WELD,Secretary of State,,REP,James Wiley,75014
+WELD,Secretary of State,,LIB,Sean Vadney,2842
+WELD,Secretary of State,,ACN,Amanda Campbell,1717
+WELD,Secretary of State,,FWD,Celeste Landry,891
+YUMA,Secretary of State,,DEM,Amanda Gonzalez,714
+YUMA,Secretary of State,,REP,James Wiley,2911
+YUMA,Secretary of State,,LIB,Sean Vadney,39
+YUMA,Secretary of State,,ACN,Amanda Campbell,27
+YUMA,Secretary of State,,FWD,Celeste Landry,11
+ADAMS,State Treasurer,,DEM,Jeff Bridges,122010
+ADAMS,State Treasurer,,REP,Kevin Grantham,67586
+ADAMS,State Treasurer,,LIB,Jodie Barr,5037
+ADAMS,State Treasurer,,AVP,Marilee Langner Sturgis,947
+ALAMOSA,State Treasurer,,DEM,Jeff Bridges,3057
+ALAMOSA,State Treasurer,,REP,Kevin Grantham,2781
+ALAMOSA,State Treasurer,,LIB,Jodie Barr,110
+ALAMOSA,State Treasurer,,AVP,Marilee Langner Sturgis,30
+ARAPAHOE,State Treasurer,,DEM,Jeff Bridges,170729
+ARAPAHOE,State Treasurer,,REP,Kevin Grantham,87766
+ARAPAHOE,State Treasurer,,LIB,Jodie Barr,5631
+ARAPAHOE,State Treasurer,,AVP,Marilee Langner Sturgis,1048
+ARCHULETA,State Treasurer,,DEM,Jeff Bridges,3311
+ARCHULETA,State Treasurer,,REP,Kevin Grantham,3653
+ARCHULETA,State Treasurer,,LIB,Jodie Barr,127
+ARCHULETA,State Treasurer,,AVP,Marilee Langner Sturgis,26
+BACA,State Treasurer,,DEM,Jeff Bridges,243
+BACA,State Treasurer,,REP,Kevin Grantham,1193
+BACA,State Treasurer,,LIB,Jodie Barr,36
+BACA,State Treasurer,,AVP,Marilee Langner Sturgis,5
+BENT,State Treasurer,,DEM,Jeff Bridges,521
+BENT,State Treasurer,,REP,Kevin Grantham,1081
+BENT,State Treasurer,,LIB,Jodie Barr,33
+BENT,State Treasurer,,AVP,Marilee Langner Sturgis,15
+BOULDER,State Treasurer,,DEM,Jeff Bridges,134632
+BOULDER,State Treasurer,,REP,Kevin Grantham,31644
+BOULDER,State Treasurer,,LIB,Jodie Barr,3150
+BOULDER,State Treasurer,,AVP,Marilee Langner Sturgis,593
+BROOMFIELD,State Treasurer,,DEM,Jeff Bridges,26394
+BROOMFIELD,State Treasurer,,REP,Kevin Grantham,12321
+BROOMFIELD,State Treasurer,,LIB,Jodie Barr,737
+BROOMFIELD,State Treasurer,,AVP,Marilee Langner Sturgis,134
+CHAFFEE,State Treasurer,,DEM,Jeff Bridges,7477
+CHAFFEE,State Treasurer,,REP,Kevin Grantham,4913
+CHAFFEE,State Treasurer,,LIB,Jodie Barr,302
+CHAFFEE,State Treasurer,,AVP,Marilee Langner Sturgis,30
+CHEYENNE,State Treasurer,,DEM,Jeff Bridges,106
+CHEYENNE,State Treasurer,,REP,Kevin Grantham,732
+CHEYENNE,State Treasurer,,LIB,Jodie Barr,9
+CHEYENNE,State Treasurer,,AVP,Marilee Langner Sturgis,3
+CLEAR CREEK,State Treasurer,,DEM,Jeff Bridges,2970
+CLEAR CREEK,State Treasurer,,REP,Kevin Grantham,1808
+CLEAR CREEK,State Treasurer,,LIB,Jodie Barr,162
+CLEAR CREEK,State Treasurer,,AVP,Marilee Langner Sturgis,26
+CONEJOS,State Treasurer,,DEM,Jeff Bridges,1548
+CONEJOS,State Treasurer,,REP,Kevin Grantham,1822
+CONEJOS,State Treasurer,,LIB,Jodie Barr,65
+CONEJOS,State Treasurer,,AVP,Marilee Langner Sturgis,15
+COSTILLA,State Treasurer,,DEM,Jeff Bridges,1167
+COSTILLA,State Treasurer,,REP,Kevin Grantham,566
+COSTILLA,State Treasurer,,LIB,Jodie Barr,53
+COSTILLA,State Treasurer,,AVP,Marilee Langner Sturgis,14
+CROWLEY,State Treasurer,,DEM,Jeff Bridges,335
+CROWLEY,State Treasurer,,REP,Kevin Grantham,948
+CROWLEY,State Treasurer,,LIB,Jodie Barr,26
+CROWLEY,State Treasurer,,AVP,Marilee Langner Sturgis,7
+CUSTER,State Treasurer,,DEM,Jeff Bridges,926
+CUSTER,State Treasurer,,REP,Kevin Grantham,1969
+CUSTER,State Treasurer,,LIB,Jodie Barr,62
+CUSTER,State Treasurer,,AVP,Marilee Langner Sturgis,8
+DELTA,State Treasurer,,DEM,Jeff Bridges,5467
+DELTA,State Treasurer,,REP,Kevin Grantham,9966
+DELTA,State Treasurer,,LIB,Jodie Barr,395
+DELTA,State Treasurer,,AVP,Marilee Langner Sturgis,89
+DENVER,State Treasurer,,DEM,Jeff Bridges,246697
+DENVER,State Treasurer,,REP,Kevin Grantham,48774
+DENVER,State Treasurer,,LIB,Jodie Barr,5054
+DENVER,State Treasurer,,AVP,Marilee Langner Sturgis,1027
+DOLORES,State Treasurer,,DEM,Jeff Bridges,274
+DOLORES,State Treasurer,,REP,Kevin Grantham,854
+DOLORES,State Treasurer,,LIB,Jodie Barr,21
+DOLORES,State Treasurer,,AVP,Marilee Langner Sturgis,6
+DOUGLAS,State Treasurer,,DEM,Jeff Bridges,95173
+DOUGLAS,State Treasurer,,REP,Kevin Grantham,102422
+DOUGLAS,State Treasurer,,LIB,Jodie Barr,3870
+DOUGLAS,State Treasurer,,AVP,Marilee Langner Sturgis,418
+EAGLE,State Treasurer,,DEM,Jeff Bridges,14523
+EAGLE,State Treasurer,,REP,Kevin Grantham,7747
+EAGLE,State Treasurer,,LIB,Jodie Barr,557
+EAGLE,State Treasurer,,AVP,Marilee Langner Sturgis,75
+EL PASO,State Treasurer,,DEM,Jeff Bridges,149782
+EL PASO,State Treasurer,,REP,Kevin Grantham,152311
+EL PASO,State Treasurer,,LIB,Jodie Barr,8283
+EL PASO,State Treasurer,,AVP,Marilee Langner Sturgis,1345
+ELBERT,State Treasurer,,DEM,Jeff Bridges,4238
+ELBERT,State Treasurer,,REP,Kevin Grantham,12356
+ELBERT,State Treasurer,,LIB,Jodie Barr,424
+ELBERT,State Treasurer,,AVP,Marilee Langner Sturgis,40
+FREMONT,State Treasurer,,DEM,Jeff Bridges,6178
+FREMONT,State Treasurer,,REP,Kevin Grantham,13197
+FREMONT,State Treasurer,,LIB,Jodie Barr,398
+FREMONT,State Treasurer,,AVP,Marilee Langner Sturgis,99
+GARFIELD,State Treasurer,,DEM,Jeff Bridges,13733
+GARFIELD,State Treasurer,,REP,Kevin Grantham,10597
+GARFIELD,State Treasurer,,LIB,Jodie Barr,666
+GARFIELD,State Treasurer,,AVP,Marilee Langner Sturgis,100
+GILPIN,State Treasurer,,DEM,Jeff Bridges,1914
+GILPIN,State Treasurer,,REP,Kevin Grantham,1324
+GILPIN,State Treasurer,,LIB,Jodie Barr,133
+GILPIN,State Treasurer,,AVP,Marilee Langner Sturgis,20
+GRAND,State Treasurer,,DEM,Jeff Bridges,4256
+GRAND,State Treasurer,,REP,Kevin Grantham,4001
+GRAND,State Treasurer,,LIB,Jodie Barr,273
+GRAND,State Treasurer,,AVP,Marilee Langner Sturgis,32
+GUNNISON,State Treasurer,,DEM,Jeff Bridges,6165
+GUNNISON,State Treasurer,,REP,Kevin Grantham,2804
+GUNNISON,State Treasurer,,LIB,Jodie Barr,255
+GUNNISON,State Treasurer,,AVP,Marilee Langner Sturgis,31
+HINSDALE,State Treasurer,,DEM,Jeff Bridges,218
+HINSDALE,State Treasurer,,REP,Kevin Grantham,258
+HINSDALE,State Treasurer,,LIB,Jodie Barr,17
+HINSDALE,State Treasurer,,AVP,Marilee Langner Sturgis,1
+HUERFANO,State Treasurer,,DEM,Jeff Bridges,1803
+HUERFANO,State Treasurer,,REP,Kevin Grantham,1730
+HUERFANO,State Treasurer,,LIB,Jodie Barr,86
+HUERFANO,State Treasurer,,AVP,Marilee Langner Sturgis,24
+JACKSON,State Treasurer,,DEM,Jeff Bridges,121
+JACKSON,State Treasurer,,REP,Kevin Grantham,491
+JACKSON,State Treasurer,,LIB,Jodie Barr,13
+JACKSON,State Treasurer,,AVP,Marilee Langner Sturgis,4
+JEFFERSON,State Treasurer,,DEM,Jeff Bridges,187730
+JEFFERSON,State Treasurer,,REP,Kevin Grantham,107991
+JEFFERSON,State Treasurer,,LIB,Jodie Barr,7372
+JEFFERSON,State Treasurer,,AVP,Marilee Langner Sturgis,1081
+KIOWA,State Treasurer,,DEM,Jeff Bridges,76
+KIOWA,State Treasurer,,REP,Kevin Grantham,603
+KIOWA,State Treasurer,,LIB,Jodie Barr,12
+KIOWA,State Treasurer,,AVP,Marilee Langner Sturgis,3
+KIT CARSON,State Treasurer,,DEM,Jeff Bridges,466
+KIT CARSON,State Treasurer,,REP,Kevin Grantham,2351
+KIT CARSON,State Treasurer,,LIB,Jodie Barr,58
+KIT CARSON,State Treasurer,,AVP,Marilee Langner Sturgis,4
+LA PLATA,State Treasurer,,DEM,Jeff Bridges,18280
+LA PLATA,State Treasurer,,REP,Kevin Grantham,10202
+LA PLATA,State Treasurer,,LIB,Jodie Barr,639
+LA PLATA,State Treasurer,,AVP,Marilee Langner Sturgis,107
+LAKE,State Treasurer,,DEM,Jeff Bridges,2058
+LAKE,State Treasurer,,REP,Kevin Grantham,1065
+LAKE,State Treasurer,,LIB,Jodie Barr,119
+LAKE,State Treasurer,,AVP,Marilee Langner Sturgis,16
+LARIMER,State Treasurer,,DEM,Jeff Bridges,116408
+LARIMER,State Treasurer,,REP,Kevin Grantham,68036
+LARIMER,State Treasurer,,LIB,Jodie Barr,4362
+LARIMER,State Treasurer,,AVP,Marilee Langner Sturgis,661
+LAS ANIMAS,State Treasurer,,DEM,Jeff Bridges,2993
+LAS ANIMAS,State Treasurer,,REP,Kevin Grantham,3140
+LAS ANIMAS,State Treasurer,,LIB,Jodie Barr,119
+LAS ANIMAS,State Treasurer,,AVP,Marilee Langner Sturgis,48
+LINCOLN,State Treasurer,,DEM,Jeff Bridges,364
+LINCOLN,State Treasurer,,REP,Kevin Grantham,1515
+LINCOLN,State Treasurer,,LIB,Jodie Barr,42
+LINCOLN,State Treasurer,,AVP,Marilee Langner Sturgis,6
+LOGAN,State Treasurer,,DEM,Jeff Bridges,1666
+LOGAN,State Treasurer,,REP,Kevin Grantham,5482
+LOGAN,State Treasurer,,LIB,Jodie Barr,151
+LOGAN,State Treasurer,,AVP,Marilee Langner Sturgis,43
+MESA,State Treasurer,,DEM,Jeff Bridges,30625
+MESA,State Treasurer,,REP,Kevin Grantham,42178
+MESA,State Treasurer,,LIB,Jodie Barr,1737
+MESA,State Treasurer,,AVP,Marilee Langner Sturgis,408
+MINERAL,State Treasurer,,DEM,Jeff Bridges,275
+MINERAL,State Treasurer,,REP,Kevin Grantham,341
+MINERAL,State Treasurer,,LIB,Jodie Barr,13
+MINERAL,State Treasurer,,AVP,Marilee Langner Sturgis,1
+MOFFAT,State Treasurer,,DEM,Jeff Bridges,1100
+MOFFAT,State Treasurer,,REP,Kevin Grantham,3918
+MOFFAT,State Treasurer,,LIB,Jodie Barr,129
+MOFFAT,State Treasurer,,AVP,Marilee Langner Sturgis,27
+MONTEZUMA,State Treasurer,,DEM,Jeff Bridges,5306
+MONTEZUMA,State Treasurer,,REP,Kevin Grantham,6775
+MONTEZUMA,State Treasurer,,LIB,Jodie Barr,282
+MONTEZUMA,State Treasurer,,AVP,Marilee Langner Sturgis,58
+MONTROSE,State Treasurer,,DEM,Jeff Bridges,7650
+MONTROSE,State Treasurer,,REP,Kevin Grantham,12791
+MONTROSE,State Treasurer,,LIB,Jodie Barr,406
+MONTROSE,State Treasurer,,AVP,Marilee Langner Sturgis,96
+MORGAN,State Treasurer,,DEM,Jeff Bridges,3102
+MORGAN,State Treasurer,,REP,Kevin Grantham,6642
+MORGAN,State Treasurer,,LIB,Jodie Barr,207
+MORGAN,State Treasurer,,AVP,Marilee Langner Sturgis,40
+OTERO,State Treasurer,,DEM,Jeff Bridges,2612
+OTERO,State Treasurer,,REP,Kevin Grantham,4179
+OTERO,State Treasurer,,LIB,Jodie Barr,135
+OTERO,State Treasurer,,AVP,Marilee Langner Sturgis,56
+OURAY,State Treasurer,,DEM,Jeff Bridges,2140
+OURAY,State Treasurer,,REP,Kevin Grantham,1291
+OURAY,State Treasurer,,LIB,Jodie Barr,67
+OURAY,State Treasurer,,AVP,Marilee Langner Sturgis,11
+PARK,State Treasurer,,DEM,Jeff Bridges,4146
+PARK,State Treasurer,,REP,Kevin Grantham,5201
+PARK,State Treasurer,,LIB,Jodie Barr,276
+PARK,State Treasurer,,AVP,Marilee Langner Sturgis,37
+PHILLIPS,State Treasurer,,DEM,Jeff Bridges,383
+PHILLIPS,State Treasurer,,REP,Kevin Grantham,1468
+PHILLIPS,State Treasurer,,LIB,Jodie Barr,28
+PHILLIPS,State Treasurer,,AVP,Marilee Langner Sturgis,9
+PITKIN,State Treasurer,,DEM,Jeff Bridges,6567
+PITKIN,State Treasurer,,REP,Kevin Grantham,2182
+PITKIN,State Treasurer,,LIB,Jodie Barr,189
+PITKIN,State Treasurer,,AVP,Marilee Langner Sturgis,13
+PROWERS,State Treasurer,,DEM,Jeff Bridges,1052
+PROWERS,State Treasurer,,REP,Kevin Grantham,2596
+PROWERS,State Treasurer,,LIB,Jodie Barr,68
+PROWERS,State Treasurer,,AVP,Marilee Langner Sturgis,19
+PUEBLO,State Treasurer,,DEM,Jeff Bridges,35695
+PUEBLO,State Treasurer,,REP,Kevin Grantham,30606
+PUEBLO,State Treasurer,,LIB,Jodie Barr,1344
+PUEBLO,State Treasurer,,AVP,Marilee Langner Sturgis,463
+RIO BLANCO,State Treasurer,,DEM,Jeff Bridges,495
+RIO BLANCO,State Treasurer,,REP,Kevin Grantham,2335
+RIO BLANCO,State Treasurer,,LIB,Jodie Barr,55
+RIO BLANCO,State Treasurer,,AVP,Marilee Langner Sturgis,9
+RIO GRANDE,State Treasurer,,DEM,Jeff Bridges,1937
+RIO GRANDE,State Treasurer,,REP,Kevin Grantham,2489
+RIO GRANDE,State Treasurer,,LIB,Jodie Barr,100
+RIO GRANDE,State Treasurer,,AVP,Marilee Langner Sturgis,27
+ROUTT,State Treasurer,,DEM,Jeff Bridges,8617
+ROUTT,State Treasurer,,REP,Kevin Grantham,4390
+ROUTT,State Treasurer,,LIB,Jodie Barr,311
+ROUTT,State Treasurer,,AVP,Marilee Langner Sturgis,44
+SAGUACHE,State Treasurer,,DEM,Jeff Bridges,1597
+SAGUACHE,State Treasurer,,REP,Kevin Grantham,1089
+SAGUACHE,State Treasurer,,LIB,Jodie Barr,60
+SAGUACHE,State Treasurer,,AVP,Marilee Langner Sturgis,13
+SAN JUAN,State Treasurer,,DEM,Jeff Bridges,382
+SAN JUAN,State Treasurer,,REP,Kevin Grantham,157
+SAN JUAN,State Treasurer,,LIB,Jodie Barr,10
+SAN JUAN,State Treasurer,,AVP,Marilee Langner Sturgis,9
+SAN MIGUEL,State Treasurer,,DEM,Jeff Bridges,2963
+SAN MIGUEL,State Treasurer,,REP,Kevin Grantham,909
+SAN MIGUEL,State Treasurer,,LIB,Jodie Barr,112
+SAN MIGUEL,State Treasurer,,AVP,Marilee Langner Sturgis,11
+SEDGWICK,State Treasurer,,DEM,Jeff Bridges,226
+SEDGWICK,State Treasurer,,REP,Kevin Grantham,747
+SEDGWICK,State Treasurer,,LIB,Jodie Barr,21
+SEDGWICK,State Treasurer,,AVP,Marilee Langner Sturgis,7
+SUMMIT,State Treasurer,,DEM,Jeff Bridges,9848
+SUMMIT,State Treasurer,,REP,Kevin Grantham,3818
+SUMMIT,State Treasurer,,LIB,Jodie Barr,349
+SUMMIT,State Treasurer,,AVP,Marilee Langner Sturgis,51
+TELLER,State Treasurer,,DEM,Jeff Bridges,4536
+TELLER,State Treasurer,,REP,Kevin Grantham,8654
+TELLER,State Treasurer,,LIB,Jodie Barr,322
+TELLER,State Treasurer,,AVP,Marilee Langner Sturgis,37
+WASHINGTON,State Treasurer,,DEM,Jeff Bridges,306
+WASHINGTON,State Treasurer,,REP,Kevin Grantham,1882
+WASHINGTON,State Treasurer,,LIB,Jodie Barr,49
+WASHINGTON,State Treasurer,,AVP,Marilee Langner Sturgis,7
+WELD,State Treasurer,,DEM,Jeff Bridges,65067
+WELD,State Treasurer,,REP,Kevin Grantham,77219
+WELD,State Treasurer,,LIB,Jodie Barr,4003
+WELD,State Treasurer,,AVP,Marilee Langner Sturgis,610
+YUMA,State Treasurer,,DEM,Jeff Bridges,672
+YUMA,State Treasurer,,REP,Kevin Grantham,2796
+YUMA,State Treasurer,,LIB,Jodie Barr,61
+YUMA,State Treasurer,,AVP,Marilee Langner Sturgis,12
+ADAMS,Attorney General,,REP,Michael J. Allen,72638
+ADAMS,Attorney General,,DEM,Jena Griswold,123271
+ALAMOSA,Attorney General,,REP,Michael J. Allen,2906
+ALAMOSA,Attorney General,,DEM,Jena Griswold,3037
+ARAPAHOE,Attorney General,,REP,Michael J. Allen,94614
+ARAPAHOE,Attorney General,,DEM,Jena Griswold,169480
+ARCHULETA,Attorney General,,REP,Michael J. Allen,3924
+ARCHULETA,Attorney General,,DEM,Jena Griswold,3528
+BACA,Attorney General,,REP,Michael J. Allen,1291
+BACA,Attorney General,,DEM,Jena Griswold,280
+BENT,Attorney General,,REP,Michael J. Allen,1112
+BENT,Attorney General,,DEM,Jena Griswold,542
+BOULDER,Attorney General,,REP,Michael J. Allen,35305
+BOULDER,Attorney General,,DEM,Jena Griswold,134250
+BROOMFIELD,Attorney General,,REP,Michael J. Allen,13344
+BROOMFIELD,Attorney General,,DEM,Jena Griswold,26227
+CHAFFEE,Attorney General,,REP,Michael J. Allen,5154
+CHAFFEE,Attorney General,,DEM,Jena Griswold,7589
+CHEYENNE,Attorney General,,REP,Michael J. Allen,758
+CHEYENNE,Attorney General,,DEM,Jena Griswold,101
+CLEAR CREEK,Attorney General,,REP,Michael J. Allen,1970
+CLEAR CREEK,Attorney General,,DEM,Jena Griswold,2973
+CONEJOS,Attorney General,,REP,Michael J. Allen,1892
+CONEJOS,Attorney General,,DEM,Jena Griswold,1545
+COSTILLA,Attorney General,,REP,Michael J. Allen,629
+COSTILLA,Attorney General,,DEM,Jena Griswold,1177
+CROWLEY,Attorney General,,REP,Michael J. Allen,955
+CROWLEY,Attorney General,,DEM,Jena Griswold,370
+CUSTER,Attorney General,,REP,Michael J. Allen,2131
+CUSTER,Attorney General,,DEM,Jena Griswold,1032
+DELTA,Attorney General,,REP,Michael J. Allen,10317
+DELTA,Attorney General,,DEM,Jena Griswold,5689
+DENVER,Attorney General,,REP,Michael J. Allen,57165
+DENVER,Attorney General,,DEM,Jena Griswold,244767
+DOLORES,Attorney General,,REP,Michael J. Allen,915
+DOLORES,Attorney General,,DEM,Jena Griswold,305
+DOUGLAS,Attorney General,,REP,Michael J. Allen,107370
+DOUGLAS,Attorney General,,DEM,Jena Griswold,94909
+EAGLE,Attorney General,,REP,Michael J. Allen,8128
+EAGLE,Attorney General,,DEM,Jena Griswold,14806
+EL PASO,Attorney General,,REP,Michael J. Allen,161645
+EL PASO,Attorney General,,DEM,Jena Griswold,151519
+ELBERT,Attorney General,,REP,Michael J. Allen,12852
+ELBERT,Attorney General,,DEM,Jena Griswold,4250
+FREMONT,Attorney General,,REP,Michael J. Allen,13060
+FREMONT,Attorney General,,DEM,Jena Griswold,6693
+GARFIELD,Attorney General,,REP,Michael J. Allen,11171
+GARFIELD,Attorney General,,DEM,Jena Griswold,14018
+GILPIN,Attorney General,,REP,Michael J. Allen,1469
+GILPIN,Attorney General,,DEM,Jena Griswold,1923
+GRAND,Attorney General,,REP,Michael J. Allen,4297
+GRAND,Attorney General,,DEM,Jena Griswold,4308
+GUNNISON,Attorney General,,REP,Michael J. Allen,2960
+GUNNISON,Attorney General,,DEM,Jena Griswold,6246
+HINSDALE,Attorney General,,REP,Michael J. Allen,273
+HINSDALE,Attorney General,,DEM,Jena Griswold,218
+HUERFANO,Attorney General,,REP,Michael J. Allen,1877
+HUERFANO,Attorney General,,DEM,Jena Griswold,1862
+JACKSON,Attorney General,,REP,Michael J. Allen,503
+JACKSON,Attorney General,,DEM,Jena Griswold,125
+JEFFERSON,Attorney General,,REP,Michael J. Allen,117366
+JEFFERSON,Attorney General,,DEM,Jena Griswold,188557
+KIOWA,Attorney General,,REP,Michael J. Allen,614
+KIOWA,Attorney General,,DEM,Jena Griswold,82
+KIT CARSON,Attorney General,,REP,Michael J. Allen,2451
+KIT CARSON,Attorney General,,DEM,Jena Griswold,480
+LA PLATA,Attorney General,,REP,Michael J. Allen,10873
+LA PLATA,Attorney General,,DEM,Jena Griswold,18913
+LAKE,Attorney General,,REP,Michael J. Allen,1201
+LAKE,Attorney General,,DEM,Jena Griswold,2114
+LARIMER,Attorney General,,REP,Michael J. Allen,71438
+LARIMER,Attorney General,,DEM,Jena Griswold,116881
+LAS ANIMAS,Attorney General,,REP,Michael J. Allen,3268
+LAS ANIMAS,Attorney General,,DEM,Jena Griswold,3006
+LINCOLN,Attorney General,,REP,Michael J. Allen,1560
+LINCOLN,Attorney General,,DEM,Jena Griswold,365
+LOGAN,Attorney General,,REP,Michael J. Allen,5923
+LOGAN,Attorney General,,DEM,Jena Griswold,1839
+MESA,Attorney General,,REP,Michael J. Allen,43518
+MESA,Attorney General,,DEM,Jena Griswold,31704
+MINERAL,Attorney General,,REP,Michael J. Allen,359
+MINERAL,Attorney General,,DEM,Jena Griswold,270
+MOFFAT,Attorney General,,REP,Michael J. Allen,4111
+MOFFAT,Attorney General,,DEM,Jena Griswold,1167
+MONTEZUMA,Attorney General,,REP,Michael J. Allen,7049
+MONTEZUMA,Attorney General,,DEM,Jena Griswold,5466
+MONTROSE,Attorney General,,REP,Michael J. Allen,13103
+MONTROSE,Attorney General,,DEM,Jena Griswold,7889
+MORGAN,Attorney General,,REP,Michael J. Allen,6992
+MORGAN,Attorney General,,DEM,Jena Griswold,3207
+OTERO,Attorney General,,REP,Michael J. Allen,4256
+OTERO,Attorney General,,DEM,Jena Griswold,2735
+OURAY,Attorney General,,REP,Michael J. Allen,1342
+OURAY,Attorney General,,DEM,Jena Griswold,2172
+PARK,Attorney General,,REP,Michael J. Allen,5498
+PARK,Attorney General,,DEM,Jena Griswold,4200
+PHILLIPS,Attorney General,,REP,Michael J. Allen,1508
+PHILLIPS,Attorney General,,DEM,Jena Griswold,392
+PITKIN,Attorney General,,REP,Michael J. Allen,2234
+PITKIN,Attorney General,,DEM,Jena Griswold,6762
+PROWERS,Attorney General,,REP,Michael J. Allen,2746
+PROWERS,Attorney General,,DEM,Jena Griswold,1204
+PUEBLO,Attorney General,,REP,Michael J. Allen,31817
+PUEBLO,Attorney General,,DEM,Jena Griswold,36387
+RIO BLANCO,Attorney General,,REP,Michael J. Allen,2406
+RIO BLANCO,Attorney General,,DEM,Jena Griswold,516
+RIO GRANDE,Attorney General,,REP,Michael J. Allen,2755
+RIO GRANDE,Attorney General,,DEM,Jena Griswold,2061
+ROUTT,Attorney General,,REP,Michael J. Allen,4713
+ROUTT,Attorney General,,DEM,Jena Griswold,8734
+SAGUACHE,Attorney General,,REP,Michael J. Allen,1126
+SAGUACHE,Attorney General,,DEM,Jena Griswold,1611
+SAN JUAN,Attorney General,,REP,Michael J. Allen,177
+SAN JUAN,Attorney General,,DEM,Jena Griswold,394
+SAN MIGUEL,Attorney General,,REP,Michael J. Allen,950
+SAN MIGUEL,Attorney General,,DEM,Jena Griswold,3044
+SEDGWICK,Attorney General,,REP,Michael J. Allen,808
+SEDGWICK,Attorney General,,DEM,Jena Griswold,246
+SUMMIT,Attorney General,,REP,Michael J. Allen,4218
+SUMMIT,Attorney General,,DEM,Jena Griswold,10089
+TELLER,Attorney General,,REP,Michael J. Allen,8947
+TELLER,Attorney General,,DEM,Jena Griswold,4698
+WASHINGTON,Attorney General,,REP,Michael J. Allen,1926
+WASHINGTON,Attorney General,,DEM,Jena Griswold,328
+WELD,Attorney General,,REP,Michael J. Allen,80969
+WELD,Attorney General,,DEM,Jena Griswold,66427
+YUMA,Attorney General,,REP,Michael J. Allen,2967
+YUMA,Attorney General,,DEM,Jena Griswold,728
+ARAPAHOE,Director of State Board of Education,1,DEM,Lisa Escárcega,2125
+ARAPAHOE,Director of State Board of Education,1,REP,Frederick Espinoza,499
+ARAPAHOE,Director of State Board of Education,1,LIB,Clayton Casciato,56
+DENVER,Director of State Board of Education,1,DEM,Lisa Escárcega,244334
+DENVER,Director of State Board of Education,1,REP,Frederick Espinoza,46021
+DENVER,Director of State Board of Education,1,LIB,Clayton Casciato,5738
+JEFFERSON,Director of State Board of Education,1,DEM,Lisa Escárcega,0
+JEFFERSON,Director of State Board of Education,1,REP,Frederick Espinoza,0
+JEFFERSON,Director of State Board of Education,1,LIB,Clayton Casciato,0
+ALAMOSA,Director of State Board of Education,3,REP,Sherri M Wright,2914
+ALAMOSA,Director of State Board of Education,3,DEM,Barb Clementi,2988
+ARCHULETA,Director of State Board of Education,3,REP,Sherri M Wright,3863
+ARCHULETA,Director of State Board of Education,3,DEM,Barb Clementi,3414
+CONEJOS,Director of State Board of Education,3,REP,Sherri M Wright,1881
+CONEJOS,Director of State Board of Education,3,DEM,Barb Clementi,1537
+COSTILLA,Director of State Board of Education,3,REP,Sherri M Wright,627
+COSTILLA,Director of State Board of Education,3,DEM,Barb Clementi,1149
+DELTA,Director of State Board of Education,3,REP,Sherri M Wright,10262
+DELTA,Director of State Board of Education,3,DEM,Barb Clementi,5426
+DOLORES,Director of State Board of Education,3,REP,Sherri M Wright,886
+DOLORES,Director of State Board of Education,3,DEM,Barb Clementi,291
+EAGLE,Director of State Board of Education,3,REP,Sherri M Wright,1254
+EAGLE,Director of State Board of Education,3,DEM,Barb Clementi,2957
+GARFIELD,Director of State Board of Education,3,REP,Sherri M Wright,10975
+GARFIELD,Director of State Board of Education,3,DEM,Barb Clementi,13479
+GUNNISON,Director of State Board of Education,3,REP,Sherri M Wright,2908
+GUNNISON,Director of State Board of Education,3,DEM,Barb Clementi,6075
+HINSDALE,Director of State Board of Education,3,REP,Sherri M Wright,276
+HINSDALE,Director of State Board of Education,3,DEM,Barb Clementi,195
+HUERFANO,Director of State Board of Education,3,REP,Sherri M Wright,1827
+HUERFANO,Director of State Board of Education,3,DEM,Barb Clementi,1800
+LA PLATA,Director of State Board of Education,3,REP,Sherri M Wright,10831
+LA PLATA,Director of State Board of Education,3,DEM,Barb Clementi,18235
+LAS ANIMAS,Director of State Board of Education,3,REP,Sherri M Wright,3314
+LAS ANIMAS,Director of State Board of Education,3,DEM,Barb Clementi,3058
+MESA,Director of State Board of Education,3,REP,Sherri M Wright,43901
+MESA,Director of State Board of Education,3,DEM,Barb Clementi,30122
+MINERAL,Director of State Board of Education,3,REP,Sherri M Wright,332
+MINERAL,Director of State Board of Education,3,DEM,Barb Clementi,275
+MOFFAT,Director of State Board of Education,3,REP,Sherri M Wright,4054
+MOFFAT,Director of State Board of Education,3,DEM,Barb Clementi,1131
+MONTEZUMA,Director of State Board of Education,3,REP,Sherri M Wright,6922
+MONTEZUMA,Director of State Board of Education,3,DEM,Barb Clementi,5350
+MONTROSE,Director of State Board of Education,3,REP,Sherri M Wright,13178
+MONTROSE,Director of State Board of Education,3,DEM,Barb Clementi,7587
+OTERO,Director of State Board of Education,3,REP,Sherri M Wright,4242
+OTERO,Director of State Board of Education,3,DEM,Barb Clementi,2684
+OURAY,Director of State Board of Education,3,REP,Sherri M Wright,1336
+OURAY,Director of State Board of Education,3,DEM,Barb Clementi,2122
+PITKIN,Director of State Board of Education,3,REP,Sherri M Wright,2243
+PITKIN,Director of State Board of Education,3,DEM,Barb Clementi,6529
+PUEBLO,Director of State Board of Education,3,REP,Sherri M Wright,30950
+PUEBLO,Director of State Board of Education,3,DEM,Barb Clementi,36516
+RIO BLANCO,Director of State Board of Education,3,REP,Sherri M Wright,2370
+RIO BLANCO,Director of State Board of Education,3,DEM,Barb Clementi,489
+RIO GRANDE,Director of State Board of Education,3,REP,Sherri M Wright,2715
+RIO GRANDE,Director of State Board of Education,3,DEM,Barb Clementi,2003
+SAGUACHE,Director of State Board of Education,3,REP,Sherri M Wright,1120
+SAGUACHE,Director of State Board of Education,3,DEM,Barb Clementi,1610
+SAN JUAN,Director of State Board of Education,3,REP,Sherri M Wright,166
+SAN JUAN,Director of State Board of Education,3,DEM,Barb Clementi,371
+SAN MIGUEL,Director of State Board of Education,3,REP,Sherri M Wright,970
+SAN MIGUEL,Director of State Board of Education,3,DEM,Barb Clementi,2931
+ADAMS,Director of State Board of Education,7,DEM,Karla Esser,939
+ADAMS,Director of State Board of Education,7,REP,Steve Barton,359
+ADAMS,Director of State Board of Education,7,LIB,Ross Klopf,41
+BROOMFIELD,Director of State Board of Education,7,DEM,Karla Esser,26269
+BROOMFIELD,Director of State Board of Education,7,REP,Steve Barton,11887
+BROOMFIELD,Director of State Board of Education,7,LIB,Ross Klopf,952
+CHAFFEE,Director of State Board of Education,7,DEM,Karla Esser,7388
+CHAFFEE,Director of State Board of Education,7,REP,Steve Barton,4719
+CHAFFEE,Director of State Board of Education,7,LIB,Ross Klopf,378
+CUSTER,Director of State Board of Education,7,DEM,Karla Esser,969
+CUSTER,Director of State Board of Education,7,REP,Steve Barton,1991
+CUSTER,Director of State Board of Education,7,LIB,Ross Klopf,98
+EL PASO,Director of State Board of Education,7,DEM,Karla Esser,165
+EL PASO,Director of State Board of Education,7,REP,Steve Barton,122
+EL PASO,Director of State Board of Education,7,LIB,Ross Klopf,7
+FREMONT,Director of State Board of Education,7,DEM,Karla Esser,6553
+FREMONT,Director of State Board of Education,7,REP,Steve Barton,12571
+FREMONT,Director of State Board of Education,7,LIB,Ross Klopf,588
+JEFFERSON,Director of State Board of Education,7,DEM,Karla Esser,166029
+JEFFERSON,Director of State Board of Education,7,REP,Steve Barton,88105
+JEFFERSON,Director of State Board of Education,7,LIB,Ross Klopf,8822
+LAKE,Director of State Board of Education,7,DEM,Karla Esser,2007
+LAKE,Director of State Board of Education,7,REP,Steve Barton,1051
+LAKE,Director of State Board of Education,7,LIB,Ross Klopf,161
+PARK,Director of State Board of Education,7,DEM,Karla Esser,4090
+PARK,Director of State Board of Education,7,REP,Steve Barton,5081
+PARK,Director of State Board of Education,7,LIB,Ross Klopf,363
+TELLER,Director of State Board of Education,7,DEM,Karla Esser,4555
+TELLER,Director of State Board of Education,7,REP,Steve Barton,8446
+TELLER,Director of State Board of Education,7,LIB,Ross Klopf,388
+WELD,Director of State Board of Education,7,DEM,Karla Esser,2
+WELD,Director of State Board of Education,7,REP,Steve Barton,0
+WELD,Director of State Board of Education,7,LIB,Ross Klopf,0
+BOULDER,Regent of the University of Colorado,2,REP,Marty Neilson,30317
+BOULDER,Regent of the University of Colorado,2,DEM,Edie Hooton,129089
+BOULDER,Regent of the University of Colorado,2,LIB,Richard Friend,5053
+BROOMFIELD,Regent of the University of Colorado,2,REP,Marty Neilson,0
+BROOMFIELD,Regent of the University of Colorado,2,DEM,Edie Hooton,0
+BROOMFIELD,Regent of the University of Colorado,2,LIB,Richard Friend,0
+CLEAR CREEK,Regent of the University of Colorado,2,REP,Marty Neilson,1756
+CLEAR CREEK,Regent of the University of Colorado,2,DEM,Edie Hooton,2823
+CLEAR CREEK,Regent of the University of Colorado,2,LIB,Richard Friend,237
+EAGLE,Regent of the University of Colorado,2,REP,Marty Neilson,6241
+EAGLE,Regent of the University of Colorado,2,DEM,Edie Hooton,10670
+EAGLE,Regent of the University of Colorado,2,LIB,Richard Friend,687
+GILPIN,Regent of the University of Colorado,2,REP,Marty Neilson,1301
+GILPIN,Regent of the University of Colorado,2,DEM,Edie Hooton,1771
+GILPIN,Regent of the University of Colorado,2,LIB,Richard Friend,167
+GRAND,Regent of the University of Colorado,2,REP,Marty Neilson,3909
+GRAND,Regent of the University of Colorado,2,DEM,Edie Hooton,3808
+GRAND,Regent of the University of Colorado,2,LIB,Richard Friend,409
+JACKSON,Regent of the University of Colorado,2,REP,Marty Neilson,449
+JACKSON,Regent of the University of Colorado,2,DEM,Edie Hooton,105
+JACKSON,Regent of the University of Colorado,2,LIB,Richard Friend,22
+JEFFERSON,Regent of the University of Colorado,2,REP,Marty Neilson,405
+JEFFERSON,Regent of the University of Colorado,2,DEM,Edie Hooton,662
+JEFFERSON,Regent of the University of Colorado,2,LIB,Richard Friend,54
+LARIMER,Regent of the University of Colorado,2,REP,Marty Neilson,34852
+LARIMER,Regent of the University of Colorado,2,DEM,Edie Hooton,77301
+LARIMER,Regent of the University of Colorado,2,LIB,Richard Friend,3788
+ROUTT,Regent of the University of Colorado,2,REP,Marty Neilson,4208
+ROUTT,Regent of the University of Colorado,2,DEM,Edie Hooton,7944
+ROUTT,Regent of the University of Colorado,2,LIB,Richard Friend,510
+SUMMIT,Regent of the University of Colorado,2,REP,Marty Neilson,3594
+SUMMIT,Regent of the University of Colorado,2,DEM,Edie Hooton,9064
+SUMMIT,Regent of the University of Colorado,2,LIB,Richard Friend,607
+WELD,Regent of the University of Colorado,2,REP,Marty Neilson,4973
+WELD,Regent of the University of Colorado,2,DEM,Edie Hooton,7529
+WELD,Regent of the University of Colorado,2,LIB,Richard Friend,405
+ADAMS,Regent of the University of Colorado,6,REP,Veanessa Burbage,2399
+ADAMS,Regent of the University of Colorado,6,DEM,Ilana Spiegel,10153
+ADAMS,Regent of the University of Colorado,6,LIB,Joe Johnson,519
+ARAPAHOE,Regent of the University of Colorado,6,REP,Veanessa Burbage,75797
+ARAPAHOE,Regent of the University of Colorado,6,DEM,Ilana Spiegel,151911
+ARAPAHOE,Regent of the University of Colorado,6,LIB,Joe Johnson,10213
+DENVER,Regent of the University of Colorado,6,REP,Veanessa Burbage,104
+DENVER,Regent of the University of Colorado,6,DEM,Ilana Spiegel,445
+DENVER,Regent of the University of Colorado,6,LIB,Joe Johnson,23
+DOUGLAS,Regent of the University of Colorado,6,REP,Veanessa Burbage,1441
+DOUGLAS,Regent of the University of Colorado,6,DEM,Ilana Spiegel,1600
+DOUGLAS,Regent of the University of Colorado,6,LIB,Joe Johnson,90
+JEFFERSON,Regent of the University of Colorado,6,REP,Veanessa Burbage,13909
+JEFFERSON,Regent of the University of Colorado,6,DEM,Ilana Spiegel,16447
+JEFFERSON,Regent of the University of Colorado,6,LIB,Joe Johnson,1513
+ADAMS,Regent of the University of Colorado,7,REP,Paul Mueller,372
+ADAMS,Regent of the University of Colorado,7,DEM,Nolbert Chavez,899
+ADAMS,Regent of the University of Colorado,7,LIB,BetteRose Ryan,57
+BROOMFIELD,Regent of the University of Colorado,7,REP,Paul Mueller,12470
+BROOMFIELD,Regent of the University of Colorado,7,DEM,Nolbert Chavez,24856
+BROOMFIELD,Regent of the University of Colorado,7,LIB,BetteRose Ryan,1334
+CHAFFEE,Regent of the University of Colorado,7,REP,Paul Mueller,4844
+CHAFFEE,Regent of the University of Colorado,7,DEM,Nolbert Chavez,6907
+CHAFFEE,Regent of the University of Colorado,7,LIB,BetteRose Ryan,518
+CUSTER,Regent of the University of Colorado,7,REP,Paul Mueller,2039
+CUSTER,Regent of the University of Colorado,7,DEM,Nolbert Chavez,912
+CUSTER,Regent of the University of Colorado,7,LIB,BetteRose Ryan,121
+EL PASO,Regent of the University of Colorado,7,REP,Paul Mueller,118
+EL PASO,Regent of the University of Colorado,7,DEM,Nolbert Chavez,154
+EL PASO,Regent of the University of Colorado,7,LIB,BetteRose Ryan,12
+FREMONT,Regent of the University of Colorado,7,REP,Paul Mueller,12701
+FREMONT,Regent of the University of Colorado,7,DEM,Nolbert Chavez,6055
+FREMONT,Regent of the University of Colorado,7,LIB,BetteRose Ryan,743
+JEFFERSON,Regent of the University of Colorado,7,REP,Paul Mueller,92731
+JEFFERSON,Regent of the University of Colorado,7,DEM,Nolbert Chavez,158457
+JEFFERSON,Regent of the University of Colorado,7,LIB,BetteRose Ryan,11236
+LAKE,Regent of the University of Colorado,7,REP,Paul Mueller,1101
+LAKE,Regent of the University of Colorado,7,DEM,Nolbert Chavez,1876
+LAKE,Regent of the University of Colorado,7,LIB,BetteRose Ryan,193
+PARK,Regent of the University of Colorado,7,REP,Paul Mueller,5177
+PARK,Regent of the University of Colorado,7,DEM,Nolbert Chavez,3802
+PARK,Regent of the University of Colorado,7,LIB,BetteRose Ryan,424
+TELLER,Regent of the University of Colorado,7,REP,Paul Mueller,8546
+TELLER,Regent of the University of Colorado,7,DEM,Nolbert Chavez,4244
+TELLER,Regent of the University of Colorado,7,LIB,BetteRose Ryan,487
+WELD,Regent of the University of Colorado,7,REP,Paul Mueller,0
+WELD,Regent of the University of Colorado,7,DEM,Nolbert Chavez,2
+WELD,Regent of the University of Colorado,7,LIB,BetteRose Ryan,0
+LOGAN,State Senator,1,DEM,Jamie Jeffery,1747
+LOGAN,State Senator,1,REP,Byron Pelton,5921
+MORGAN,State Senator,1,DEM,Jamie Jeffery,3177
+MORGAN,State Senator,1,REP,Byron Pelton,6776
+PHILLIPS,State Senator,1,DEM,Jamie Jeffery,375
+PHILLIPS,State Senator,1,REP,Byron Pelton,1498
+SEDGWICK,State Senator,1,DEM,Jamie Jeffery,235
+SEDGWICK,State Senator,1,REP,Byron Pelton,803
+WASHINGTON,State Senator,1,DEM,Jamie Jeffery,312
+WASHINGTON,State Senator,1,REP,Byron Pelton,1925
+WELD,State Senator,1,DEM,Jamie Jeffery,16217
+WELD,State Senator,1,REP,Byron Pelton,28358
+YUMA,State Senator,1,DEM,Jamie Jeffery,689
+YUMA,State Senator,1,REP,Byron Pelton,2970
+PUEBLO,State Senator,3,DEM,Aaron Gutierrez,36975
+PUEBLO,State Senator,3,REP,Dana Charles,30990
+CHAFFEE,State Senator,4,DEM,Justin Kurth,7691
+CHAFFEE,State Senator,4,REP,Teddy Collins,4914
+CUSTER,State Senator,4,DEM,Justin Kurth,1019
+CUSTER,State Senator,4,REP,Teddy Collins,2096
+DOUGLAS,State Senator,4,DEM,Justin Kurth,4233
+DOUGLAS,State Senator,4,REP,Teddy Collins,8910
+FREMONT,State Senator,4,DEM,Justin Kurth,6837
+FREMONT,State Senator,4,REP,Teddy Collins,12918
+JEFFERSON,State Senator,4,DEM,Justin Kurth,10142
+JEFFERSON,State Senator,4,REP,Teddy Collins,8270
+LAKE,State Senator,4,DEM,Justin Kurth,2107
+LAKE,State Senator,4,REP,Teddy Collins,1131
+PARK,State Senator,4,DEM,Justin Kurth,4276
+PARK,State Senator,4,REP,Teddy Collins,5329
+TELLER,State Senator,4,DEM,Justin Kurth,4638
+TELLER,State Senator,4,REP,Teddy Collins,8745
+DELTA,State Senator,7,REP,Janice Rich,2307
+MESA,State Senator,7,REP,Janice Rich,52077
+CLEAR CREEK,State Senator,8,DEM,Dylan Roberts,3066
+CLEAR CREEK,State Senator,8,REP,Corey Marshall,1875
+EAGLE,State Senator,8,DEM,Dylan Roberts,12732
+EAGLE,State Senator,8,REP,Corey Marshall,6591
+GARFIELD,State Senator,8,DEM,Dylan Roberts,1028
+GARFIELD,State Senator,8,REP,Corey Marshall,1758
+GILPIN,State Senator,8,DEM,Dylan Roberts,1959
+GILPIN,State Senator,8,REP,Corey Marshall,1450
+GRAND,State Senator,8,DEM,Dylan Roberts,4525
+GRAND,State Senator,8,REP,Corey Marshall,4060
+JACKSON,State Senator,8,DEM,Dylan Roberts,164
+JACKSON,State Senator,8,REP,Corey Marshall,450
+MOFFAT,State Senator,8,DEM,Dylan Roberts,1243
+MOFFAT,State Senator,8,REP,Corey Marshall,3982
+RIO BLANCO,State Senator,8,DEM,Dylan Roberts,591
+RIO BLANCO,State Senator,8,REP,Corey Marshall,2280
+ROUTT,State Senator,8,DEM,Dylan Roberts,9488
+ROUTT,State Senator,8,REP,Corey Marshall,4154
+SUMMIT,State Senator,8,DEM,Dylan Roberts,10460
+SUMMIT,State Senator,8,REP,Corey Marshall,3773
+EL PASO,State Senator,9,REP,Terri Carver,51234
+EL PASO,State Senator,9,DEM,William Delano Moses III,38655
+EL PASO,State Senator,11,DEM,Tony Exum Sr,29075
+EL PASO,State Senator,11,REP,Levon Stilson,17120
+EL PASO,State Senator,11,LIB,Janet Turner,1796
+BOULDER,State Senator,15,REP,Rob Woodward,3242
+BOULDER,State Senator,15,DEM,Janice Marchman,10803
+LARIMER,State Senator,15,REP,Rob Woodward,35523
+LARIMER,State Senator,15,DEM,Janice Marchman,40879
+BOULDER,State Senator,17,DEM,Katie Wallace,57593
+BOULDER,State Senator,17,REP,Pat Miller,17264
+BROOMFIELD,State Senator,17,DEM,Katie Wallace,0
+BROOMFIELD,State Senator,17,REP,Pat Miller,0
+WELD,State Senator,17,DEM,Katie Wallace,7942
+WELD,State Senator,17,REP,Pat Miller,4732
+JEFFERSON,State Senator,20,REP,Richard (Rich) Mancuso,36536
+JEFFERSON,State Senator,20,DEM,Sheila Lieder,54579
+ADAMS,State Senator,21,REP,Frederick Alfred Jr,19298
+ADAMS,State Senator,21,DEM,Adrienne Benavidez,36917
+ARAPAHOE,State Senator,21,REP,Frederick Alfred Jr,2075
+ARAPAHOE,State Senator,21,DEM,Adrienne Benavidez,728
+JEFFERSON,State Senator,22,REP,Steve Harkess,20003
+JEFFERSON,State Senator,22,DEM,Monica Irasema Duran,52181
+ADAMS,State Senator,24,REP,Kevin Allen,24804
+ADAMS,State Senator,24,DEM,Kyle Mullica,40607
+ADAMS,State Senator,25,REP,Paul Kohlhoff,12907
+ADAMS,State Senator,25,DEM,William Lindstedt,25198
+ADAMS,State Senator,25,UAF,Mark Philip Bromley,1208
+BROOMFIELD,State Senator,25,REP,Paul Kohlhoff,12018
+BROOMFIELD,State Senator,25,DEM,William Lindstedt,26479
+BROOMFIELD,State Senator,25,UAF,Mark Philip Bromley,801
+WELD,State Senator,25,REP,Paul Kohlhoff,0
+WELD,State Senator,25,DEM,William Lindstedt,2
+WELD,State Senator,25,UAF,Mark Philip Bromley,0
+ARAPAHOE,State Senator,27,REP,Danielle Lammon,27325
+ARAPAHOE,State Senator,27,DEM,Tom Sullivan,44634
+ARAPAHOE,State Senator,27,LIB,Michele Poague,1480
+DOUGLAS,State Senator,27,REP,Danielle Lammon,1312
+DOUGLAS,State Senator,27,DEM,Tom Sullivan,1576
+DOUGLAS,State Senator,27,LIB,Michele Poague,33
+ARAPAHOE,State Senator,29,DEM,Iman M. Jodeh,37659
+ARAPAHOE,State Senator,29,REP,Robert McKenna,15035
+DOUGLAS,State Senator,30,REP,John Carson,45668
+DOUGLAS,State Senator,30,DEM,Kevin Leung,50371
+DENVER,State Senator,31,DEM,Matt Ball,69511
+ARAPAHOE,State Senator,32,DEM,Emily Sirota,2264
+ARAPAHOE,State Senator,32,REP,Sydnnia Wulff,558
+DENVER,State Senator,32,DEM,Emily Sirota,47663
+DENVER,State Senator,32,REP,Sydnnia Wulff,11827
+JEFFERSON,State Senator,32,DEM,Emily Sirota,0
+JEFFERSON,State Senator,32,REP,Sydnnia Wulff,0
+DENVER,State Senator,34,DEM,Chela Garcia Irlando,57955
+DENVER,State Senator,34,REP,Jennifer Qualteri,8937
+DENVER,State Senator,34,LIB,Jacob Luria,1382
+BACA,State Senator,35,REP,Rod Pelton,1275
+BACA,State Senator,35,LIB,Richard Graf,40
+BACA,State Senator,35,UAF,Travis Star Nelson,22
+BENT,State Senator,35,REP,Rod Pelton,1098
+BENT,State Senator,35,LIB,Richard Graf,23
+BENT,State Senator,35,UAF,Travis Star Nelson,49
+CHEYENNE,State Senator,35,REP,Rod Pelton,777
+CHEYENNE,State Senator,35,LIB,Richard Graf,5
+CHEYENNE,State Senator,35,UAF,Travis Star Nelson,16
+CROWLEY,State Senator,35,REP,Rod Pelton,898
+CROWLEY,State Senator,35,LIB,Richard Graf,25
+CROWLEY,State Senator,35,UAF,Travis Star Nelson,77
+EL PASO,State Senator,35,REP,Rod Pelton,24084
+EL PASO,State Senator,35,LIB,Richard Graf,913
+EL PASO,State Senator,35,UAF,Travis Star Nelson,670
+ELBERT,State Senator,35,REP,Rod Pelton,12414
+ELBERT,State Senator,35,LIB,Richard Graf,459
+ELBERT,State Senator,35,UAF,Travis Star Nelson,333
+HUERFANO,State Senator,35,REP,Rod Pelton,1677
+HUERFANO,State Senator,35,LIB,Richard Graf,64
+HUERFANO,State Senator,35,UAF,Travis Star Nelson,322
+KIOWA,State Senator,35,REP,Rod Pelton,641
+KIOWA,State Senator,35,LIB,Richard Graf,8
+KIOWA,State Senator,35,UAF,Travis Star Nelson,7
+KIT CARSON,State Senator,35,REP,Rod Pelton,2474
+KIT CARSON,State Senator,35,LIB,Richard Graf,49
+KIT CARSON,State Senator,35,UAF,Travis Star Nelson,28
+LAS ANIMAS,State Senator,35,REP,Rod Pelton,3119
+LAS ANIMAS,State Senator,35,LIB,Richard Graf,122
+LAS ANIMAS,State Senator,35,UAF,Travis Star Nelson,446
+LINCOLN,State Senator,35,REP,Rod Pelton,1557
+LINCOLN,State Senator,35,LIB,Richard Graf,33
+LINCOLN,State Senator,35,UAF,Travis Star Nelson,43
+OTERO,State Senator,35,REP,Rod Pelton,4162
+OTERO,State Senator,35,LIB,Richard Graf,157
+OTERO,State Senator,35,UAF,Travis Star Nelson,417
+PROWERS,State Senator,35,REP,Rod Pelton,2798
+PROWERS,State Senator,35,LIB,Richard Graf,42
+PROWERS,State Senator,35,UAF,Travis Star Nelson,69
+DENVER,State Representative,1,DEM,Javier Mabrey,21955
+DENVER,State Representative,1,REP,Joseph Montoya,7881
+JEFFERSON,State Representative,1,DEM,Javier Mabrey,0
+JEFFERSON,State Representative,1,REP,Joseph Montoya,0
+DENVER,State Representative,2,DEM,Scott Baldermann,35718
+DENVER,State Representative,2,REP,Carey Marin,10265
+ARAPAHOE,State Representative,3,DEM,Gena Ozols,14027
+ARAPAHOE,State Representative,3,REP,Rebecca Winegar,6412
+DENVER,State Representative,3,DEM,Gena Ozols,10108
+DENVER,State Representative,3,REP,Rebecca Winegar,3431
+DENVER,State Representative,4,REP,Ellwood Ervin,4786
+DENVER,State Representative,4,DEM,Cecelia Espenoza,30763
+DENVER,State Representative,4,FWD,Bill Hare,718
+DENVER,State Representative,5,DEM,Justine Sandoval,31851
+DENVER,State Representative,5,REP,Johnnie W. Johnson,4073
+DENVER,State Representative,6,DEM,Iris Halpern,35304
+DENVER,State Representative,6,REP,Kathleen Angel,4558
+DENVER,State Representative,7,DEM,Jennifer Bacon,22807
+DENVER,State Representative,7,LIB,Jeff Wilson,3439
+DENVER,State Representative,8,REP,Carolyn Barnes,3759
+DENVER,State Representative,8,DEM,Lindsay Gilchrist,38726
+DENVER,State Representative,8,UNI,Jesse Lashawn Parris,616
+ARAPAHOE,State Representative,9,REP,Tom Cowhick,1535
+ARAPAHOE,State Representative,9,DEM,Monica VanBuskirk,6593
+DENVER,State Representative,9,REP,Tom Cowhick,5337
+DENVER,State Representative,9,DEM,Monica VanBuskirk,20589
+BOULDER,State Representative,10,DEM,Junie Joseph,28937
+BOULDER,State Representative,11,DEM,Karen McCormick,31911
+BOULDER,State Representative,12,REP,Ryan Rhatigan,9089
+BOULDER,State Representative,12,DEM,Kyle Brown,39548
+BROOMFIELD,State Representative,12,REP,Ryan Rhatigan,0
+BROOMFIELD,State Representative,12,DEM,Kyle Brown,0
+CHAFFEE,State Representative,13,DEM,Consuelo Redhorse,7067
+CHAFFEE,State Representative,13,REP,Miguel Martinez,4512
+GRAND,State Representative,13,DEM,Consuelo Redhorse,4406
+GRAND,State Representative,13,REP,Miguel Martinez,4116
+JACKSON,State Representative,13,DEM,Consuelo Redhorse,142
+JACKSON,State Representative,13,REP,Miguel Martinez,444
+LAKE,State Representative,13,DEM,Consuelo Redhorse,2225
+LAKE,State Representative,13,REP,Miguel Martinez,980
+PARK,State Representative,13,DEM,Consuelo Redhorse,4277
+PARK,State Representative,13,REP,Miguel Martinez,5261
+SUMMIT,State Representative,13,DEM,Consuelo Redhorse,9884
+SUMMIT,State Representative,13,REP,Miguel Martinez,4116
+EL PASO,State Representative,14,REP,Ava Flanell,27326
+EL PASO,State Representative,14,DEM,Sarah Emery,23923
+EL PASO,State Representative,15,DEM,Jeff K. Livingston,19025
+EL PASO,State Representative,15,REP,Pricella Tiegen,18474
+EL PASO,State Representative,15,LIB,Doug Jones,1394
+EL PASO,State Representative,16,REP,Jill Haffley,14580
+EL PASO,State Representative,16,DEM,Steph Vigil,19963
+EL PASO,State Representative,16,LIB,John C Hjersman,855
+EL PASO,State Representative,16,UAF,Isaac Contreras (Write-In),15
+EL PASO,State Representative,17,DEM,Regina English,13885
+EL PASO,State Representative,17,REP,Laura Martin,6873
+EL PASO,State Representative,17,LIB,John Michael Angle,639
+EL PASO,State Representative,17,REP,Sherrea Sterling (Write-In),21
+EL PASO,State Representative,18,DEM,Amy T Paschal,24587
+EL PASO,State Representative,18,REP,Adriana Cuva,16510
+TELLER,State Representative,18,DEM,Amy T Paschal,10
+TELLER,State Representative,18,REP,Adriana Cuva,6
+BOULDER,State Representative,19,REP,Dan Woog,5017
+BOULDER,State Representative,19,DEM,Jillaire McMillan,11739
+WELD,State Representative,19,REP,Dan Woog,16547
+WELD,State Representative,19,DEM,Jillaire McMillan,18354
+EL PASO,State Representative,20,REP,Jarvis Caldwell,35217
+EL PASO,State Representative,21,REP,Brenda Miller,11577
+EL PASO,State Representative,21,DEM,Michelle Tweed,12115
+EL PASO,State Representative,22,DEM,Michael Pierson,19174
+EL PASO,State Representative,22,REP,Ken deGraaf,20046
+JEFFERSON,State Representative,23,DEM,Alexis Hoffkling,30157
+JEFFERSON,State Representative,23,LIB,Ross Metler,11780
+ADAMS,State Representative,24,DEM,Lisa Feret,965
+ADAMS,State Representative,24,REP,Kristopher Johnson,371
+JEFFERSON,State Representative,24,DEM,Lisa Feret,29357
+JEFFERSON,State Representative,24,REP,Kristopher Johnson,16762
+JEFFERSON,State Representative,25,REP,Mark Herzfeld,22853
+JEFFERSON,State Representative,25,DEM,Tammy Story,30074
+EAGLE,State Representative,26,DEM,Meghan Lukens,12390
+EAGLE,State Representative,26,REP,James Kellogg,6519
+MOFFAT,State Representative,26,DEM,Meghan Lukens,1303
+MOFFAT,State Representative,26,REP,James Kellogg,3894
+RIO BLANCO,State Representative,26,DEM,Meghan Lukens,578
+RIO BLANCO,State Representative,26,REP,James Kellogg,2268
+ROUTT,State Representative,26,DEM,Meghan Lukens,9612
+ROUTT,State Representative,26,REP,James Kellogg,4007
+JEFFERSON,State Representative,27,DEM,Danielle Varda,30046
+JEFFERSON,State Representative,27,REP,Eric Bodenstab,17013
+JEFFERSON,State Representative,28,DEM,David Rein,28905
+ADAMS,State Representative,29,REP,Kristine Ireland,8150
+ADAMS,State Representative,29,DEM,Lori Goldstein,14468
+JEFFERSON,State Representative,29,REP,Kristine Ireland,7364
+JEFFERSON,State Representative,29,DEM,Lori Goldstein,13887
+JEFFERSON,State Representative,30,DEM,Rebekah Stewart,25604
+JEFFERSON,State Representative,30,REP,William Tyler Switzer,10630
+ADAMS,State Representative,31,DEM,Gabriel Cervantes,18558
+ADAMS,State Representative,31,REP,Ray Roll,8906
+ADAMS,State Representative,32,REP,Michelle D. Lee,10055
+ADAMS,State Representative,32,DEM,Chris VanDijk,20187
+ADAMS,State Representative,33,DEM,Kenny Van Nguyen,5197
+ADAMS,State Representative,33,REP,Nate Jorgensen,4380
+BROOMFIELD,State Representative,33,DEM,Kenny Van Nguyen,26853
+BROOMFIELD,State Representative,33,REP,Nate Jorgensen,12270
+WELD,State Representative,33,DEM,Kenny Van Nguyen,2
+WELD,State Representative,33,REP,Nate Jorgensen,0
+ADAMS,State Representative,34,REP,Craig Sullivan,14268
+ADAMS,State Representative,34,DEM,Jenny Willford,22876
+ADAMS,State Representative,35,DEM,Lorena Garcia,20175
+JEFFERSON,State Representative,35,DEM,Lorena Garcia,1390
+ADAMS,State Representative,36,DEM,Michael Carter,10388
+ADAMS,State Representative,36,REP,Paul E. Nelson,2399
+ADAMS,State Representative,36,LIB,Andrew Gibson,332
+ARAPAHOE,State Representative,36,DEM,Michael Carter,10577
+ARAPAHOE,State Representative,36,REP,Paul E. Nelson,4810
+ARAPAHOE,State Representative,36,LIB,Andrew Gibson,351
+ARAPAHOE,State Representative,37,REP,Jill Thompson,15903
+ARAPAHOE,State Representative,37,DEM,Chad Clifford,25410
+ARAPAHOE,State Representative,38,DEM,Gretchen Rydin,24960
+ARAPAHOE,State Representative,38,CEN,Tim Martin,4041
+ARAPAHOE,State Representative,38,LIB,Norm Olsen,5033
+ARAPAHOE,State Representative,38,UAF,Allison Madrigal,4555
+JEFFERSON,State Representative,38,DEM,Gretchen Rydin,3375
+JEFFERSON,State Representative,38,CEN,Tim Martin,791
+JEFFERSON,State Representative,38,LIB,Norm Olsen,1144
+JEFFERSON,State Representative,38,UAF,Allison Madrigal,901
+DOUGLAS,State Representative,39,REP,Brandi Bradley,29741
+DOUGLAS,State Representative,39,DEM,Christian Schilder,25455
+ARAPAHOE,State Representative,40,REP,Clinton Porter,11261
+ARAPAHOE,State Representative,40,DEM,Naquetta Ricks,23499
+ARAPAHOE,State Representative,41,DEM,Jamie Jackson,22272
+ARAPAHOE,State Representative,42,DEM,Sarah Amelia Woodson,14770
+DOUGLAS,State Representative,43,DEM,"Robert ""Bob"" Marshall",26959
+DOUGLAS,State Representative,43,REP,Nate Marsh,20528
+DOUGLAS,State Representative,44,REP,Anthony Hartsook,23164
+DOUGLAS,State Representative,44,DEM,Richard Bowness,20836
+DOUGLAS,State Representative,44,LIB,John H Sutton,1037
+DOUGLAS,State Representative,45,DEM,Michael Clarkson,21296
+DOUGLAS,State Representative,45,REP,Max Brooks,27815
+DOUGLAS,State Representative,45,LIB,Caryn Ann Harlos,1030
+PUEBLO,State Representative,46,REP,Jonathan Post,16396
+PUEBLO,State Representative,46,DEM,Tisha Mauro,21434
+BACA,State Representative,47,DEM,Vic Meyers,237
+BACA,State Representative,47,REP,Ty Winter,1313
+BENT,State Representative,47,DEM,Vic Meyers,516
+BENT,State Representative,47,REP,Ty Winter,1129
+CROWLEY,State Representative,47,DEM,Vic Meyers,366
+CROWLEY,State Representative,47,REP,Ty Winter,926
+HUERFANO,State Representative,47,DEM,Vic Meyers,1613
+HUERFANO,State Representative,47,REP,Ty Winter,1610
+KIOWA,State Representative,47,DEM,Vic Meyers,65
+KIOWA,State Representative,47,REP,Ty Winter,620
+LAS ANIMAS,State Representative,47,DEM,Vic Meyers,2700
+LAS ANIMAS,State Representative,47,REP,Ty Winter,3750
+OTERO,State Representative,47,DEM,Vic Meyers,2621
+OTERO,State Representative,47,REP,Ty Winter,4349
+PROWERS,State Representative,47,DEM,Vic Meyers,1093
+PROWERS,State Representative,47,REP,Ty Winter,2802
+PUEBLO,State Representative,47,DEM,Vic Meyers,4418
+PUEBLO,State Representative,47,REP,Ty Winter,6437
+ADAMS,State Representative,48,REP,Carlos Barron,9784
+ADAMS,State Representative,48,DEM,Dez Packard,9856
+ADAMS,State Representative,48,LIB,Eric E. Joss,570
+WELD,State Representative,48,REP,Carlos Barron,9888
+WELD,State Representative,48,DEM,Dez Packard,6299
+WELD,State Representative,48,LIB,Eric E. Joss,466
+BOULDER,State Representative,49,REP,Michael Sheperek,4190
+BOULDER,State Representative,49,DEM,Lesley Smith,20685
+CLEAR CREEK,State Representative,49,REP,Michael Sheperek,1891
+CLEAR CREEK,State Representative,49,DEM,Lesley Smith,3005
+GILPIN,State Representative,49,REP,Michael Sheperek,1415
+GILPIN,State Representative,49,DEM,Lesley Smith,1949
+LARIMER,State Representative,49,REP,Michael Sheperek,8811
+LARIMER,State Representative,49,DEM,Lesley Smith,9505
+WELD,State Representative,50,REP,Ryan Gonzalez,8510
+WELD,State Representative,50,DEM,Tommy Butler,12949
+LARIMER,State Representative,51,REP,Amy Parks,23081
+LARIMER,State Representative,51,DEM,Jacki Marsh,24425
+LARIMER,State Representative,52,DEM,Yara Zokaie,31282
+LARIMER,State Representative,52,CEN,Steve Yurash,13003
+LARIMER,State Representative,53,REP,Daniel Frick,7310
+LARIMER,State Representative,53,DEM,Andy Boesenecker,31491
+DELTA,State Representative,54,REP,Jason Bias,7403
+DELTA,State Representative,54,DEM,Mallory Martin,3105
+MESA,State Representative,54,REP,Jason Bias,20983
+MESA,State Representative,54,DEM,Mallory Martin,11371
+MESA,State Representative,55,REP,Rick Taggart,24474
+MESA,State Representative,55,DEM,Brittni Packard,17050
+ADAMS,State Representative,56,REP,Chris Richardson,4807
+ADAMS,State Representative,56,LIB,Amy L. Lunde,1840
+ARAPAHOE,State Representative,56,REP,Chris Richardson,4589
+ARAPAHOE,State Representative,56,LIB,Amy L. Lunde,2671
+CHEYENNE,State Representative,56,REP,Chris Richardson,756
+CHEYENNE,State Representative,56,LIB,Amy L. Lunde,51
+EL PASO,State Representative,56,REP,Chris Richardson,7469
+EL PASO,State Representative,56,LIB,Amy L. Lunde,2030
+ELBERT,State Representative,56,REP,Chris Richardson,12577
+ELBERT,State Representative,56,LIB,Amy L. Lunde,3408
+KIT CARSON,State Representative,56,REP,Chris Richardson,2424
+KIT CARSON,State Representative,56,LIB,Amy L. Lunde,306
+LINCOLN,State Representative,56,REP,Chris Richardson,1532
+LINCOLN,State Representative,56,LIB,Amy L. Lunde,291
+EAGLE,State Representative,57,DEM,Elizabeth Velasco,2888
+EAGLE,State Representative,57,REP,Russ Andrews,1045
+GARFIELD,State Representative,57,DEM,Elizabeth Velasco,13886
+GARFIELD,State Representative,57,REP,Russ Andrews,11143
+PITKIN,State Representative,57,DEM,Elizabeth Velasco,6592
+PITKIN,State Representative,57,REP,Russ Andrews,2293
+DELTA,State Representative,58,REP,Larry Don Suckla,2770
+DOLORES,State Representative,58,REP,Larry Don Suckla,874
+GUNNISON,State Representative,58,REP,Larry Don Suckla,3854
+HINSDALE,State Representative,58,REP,Larry Don Suckla,273
+MONTEZUMA,State Representative,58,REP,Larry Don Suckla,2351
+MONTROSE,State Representative,58,REP,Larry Don Suckla,14134
+OURAY,State Representative,58,REP,Larry Don Suckla,1516
+SAN MIGUEL,State Representative,58,REP,Larry Don Suckla,1437
+ARCHULETA,State Representative,59,DEM,Katie Stewart,3502
+ARCHULETA,State Representative,59,REP,Naomi Riess,3851
+LA PLATA,State Representative,59,DEM,Katie Stewart,18956
+LA PLATA,State Representative,59,REP,Naomi Riess,10470
+MONTEZUMA,State Representative,59,DEM,Katie Stewart,4585
+MONTEZUMA,State Representative,59,REP,Naomi Riess,4477
+SAN JUAN,State Representative,59,DEM,Katie Stewart,389
+SAN JUAN,State Representative,59,REP,Naomi Riess,163
+CHAFFEE,State Representative,60,DEM,Kathryn Kester Green,580
+CHAFFEE,State Representative,60,REP,Matt Alexander,390
+CUSTER,State Representative,60,DEM,Kathryn Kester Green,977
+CUSTER,State Representative,60,REP,Matt Alexander,2100
+FREMONT,State Representative,60,DEM,Kathryn Kester Green,6474
+FREMONT,State Representative,60,REP,Matt Alexander,13095
+PUEBLO,State Representative,60,DEM,Kathryn Kester Green,2300
+PUEBLO,State Representative,60,REP,Matt Alexander,4363
+TELLER,State Representative,60,DEM,Kathryn Kester Green,4453
+TELLER,State Representative,60,REP,Matt Alexander,8625
+ARAPAHOE,State Representative,61,REP,Scott Shamblin,15325
+ARAPAHOE,State Representative,61,DEM,Eliza Hamrick,23773
+ARAPAHOE,State Representative,61,LIB,Kevin Gulbranson,780
+DOUGLAS,State Representative,61,REP,Scott Shamblin,1500
+DOUGLAS,State Representative,61,DEM,Eliza Hamrick,1772
+DOUGLAS,State Representative,61,LIB,Kevin Gulbranson,46
+ALAMOSA,State Representative,62,DEM,Matthew Martinez,3360
+ALAMOSA,State Representative,62,REP,Steven Rodriguez,2538
+ALAMOSA,State Representative,62,LIB,Donald Vermillion,141
+CONEJOS,State Representative,62,DEM,Matthew Martinez,1660
+CONEJOS,State Representative,62,REP,Steven Rodriguez,1744
+CONEJOS,State Representative,62,LIB,Donald Vermillion,43
+COSTILLA,State Representative,62,DEM,Matthew Martinez,1206
+COSTILLA,State Representative,62,REP,Steven Rodriguez,569
+COSTILLA,State Representative,62,LIB,Donald Vermillion,58
+HUERFANO,State Representative,62,DEM,Matthew Martinez,187
+HUERFANO,State Representative,62,REP,Steven Rodriguez,247
+HUERFANO,State Representative,62,LIB,Donald Vermillion,13
+MINERAL,State Representative,62,DEM,Matthew Martinez,280
+MINERAL,State Representative,62,REP,Steven Rodriguez,318
+MINERAL,State Representative,62,LIB,Donald Vermillion,12
+PUEBLO,State Representative,62,DEM,Matthew Martinez,8440
+PUEBLO,State Representative,62,REP,Steven Rodriguez,3641
+PUEBLO,State Representative,62,LIB,Donald Vermillion,397
+RIO GRANDE,State Representative,62,DEM,Matthew Martinez,2212
+RIO GRANDE,State Representative,62,REP,Steven Rodriguez,2460
+RIO GRANDE,State Representative,62,LIB,Donald Vermillion,90
+SAGUACHE,State Representative,62,DEM,Matthew Martinez,1652
+SAGUACHE,State Representative,62,REP,Steven Rodriguez,1025
+SAGUACHE,State Representative,62,LIB,Donald Vermillion,75
+LOGAN,State Representative,63,REP,Dusty Johnson,6093
+MORGAN,State Representative,63,REP,Dusty Johnson,7808
+PHILLIPS,State Representative,63,REP,Dusty Johnson,1549
+SEDGWICK,State Representative,63,REP,Dusty Johnson,829
+WASHINGTON,State Representative,63,REP,Dusty Johnson,1891
+WELD,State Representative,63,REP,Dusty Johnson,6698
+YUMA,State Representative,63,REP,Dusty Johnson,3038
+LARIMER,State Representative,64,DEM,Maureen (Mo) Dower,4649
+LARIMER,State Representative,64,REP,Scott L. Slaugh,4477
+WELD,State Representative,64,DEM,Maureen (Mo) Dower,16734
+WELD,State Representative,64,REP,Scott L. Slaugh,21691
+LARIMER,State Representative,65,REP,Lori Garcia Sander,17831
+WELD,State Representative,65,REP,Lori Garcia Sander,18376
+ADAMS,Regional Transportation District Director,B,,John Glenn,4952
+ADAMS,Regional Transportation District Director,B,,Bianka Emerson,5695
+DENVER,Regional Transportation District Director,B,,John Glenn,25429
+DENVER,Regional Transportation District Director,B,,Bianka Emerson,20164
+DENVER,Regional Transportation District Director,C,,Joe Meyer,58306
+ADAMS,Regional Transportation District Director,J,,Coleman Erickson,43353
+JEFFERSON,Regional Transportation District Director,J,,Coleman Erickson,12913
+ADAMS,Regional Transportation District Director,K,,Michael Farrington,30832
+ADAMS,Regional Transportation District Director,K,,Jessica Sandgren,33194
+WELD,Regional Transportation District Director,K,,Michael Farrington,3
+WELD,Regional Transportation District Director,K,,Jessica Sandgren,5
+ADAMS,Regional Transportation District Director,L,,Ian Harwick,14076
+JEFFERSON,Regional Transportation District Director,L,,Ian Harwick,44503
+ARAPAHOE,Regional Transportation District Director,N,,Cindy Arcuri,2519
+JEFFERSON,Regional Transportation District Director,N,,Cindy Arcuri,62488
+BOULDER,Regional Transportation District Director,O,,Jack Rosenthal,45275
+BOULDER,Regional Transportation District Director,O,,Audrey DeBarros,34173
